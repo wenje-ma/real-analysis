@@ -146,7 +146,7 @@ $\blacksquare$
 
 ### 解答 2
 
-由**定义 5.1.5 ($\sigma$-有限测度)**, $\mu$ $\sigma$-有限, 存在 $X=\bigcup_{m=1}^{\infty}X_{m}$ 且 $\mu\left(X_{m}\right)<\infty$. 固定 $m$, 在 $X_{m}$ 上 $\mu\left(X_{m}\right)<\infty$ 且 $f_{n}\to{}f$ 几乎处处 (**定义 9.1.1 (几乎处处收敛)**), 由**定理 9.1.15 (叶戈罗夫定理)**, 对每个 $j\in\mathbb{N}$ 存在可测集 $E_{mj}\subset{}X_{m}$ 使 $\mu\left(X_{m}\setminus{}E_{mj}\right)<2^{-j}$ 且 $f_{n}\to{}f$ 在 $E_{mj}$ 上一致收敛.
+由**定义 5.1.5 ($\sigma$-有限测度)**, $\mu$ $\sigma$-有限, 存在 $X=\bigcup_{m=1}^{\infty}X_{m}$ 且 $\mu\left(X_{m}\right)<\infty$. 固定 $m$, 在 $X_{m}$ 上 $\mu\left(X_{m}\right)<\infty$ 且 $f_{n}\to{}f$ 几乎处处 (**定义 9.1.1 (几乎处处收敛)**), 由**定理 9.1.15 (Egorov 定理)**, 对每个 $j\in\mathbb{N}$ 存在可测集 $E_{mj}\subset{}X_{m}$ 使 $\mu\left(X_{m}\setminus{}E_{mj}\right)<2^{-j}$ 且 $f_{n}\to{}f$ 在 $E_{mj}$ 上一致收敛.
 
 令 $F_{m}:=\bigcup_{j=1}^{\infty}E_{mj}$. 则 $X_{m}\setminus{}F_{m}=\bigcap_{j=1}^{\infty}\left(X_{m}\setminus{}E_{mj}\right)$, 且 $\mu\left(X_{m}\setminus{}F_{m}\right)\le\mu\left(X_{m}\setminus{}E_{mj}\right)<2^{-j}$ 对所有 $j$ 成立, 故 $\mu\left(X_{m}\setminus{}F_{m}\right)=0$. 令 $F:=\bigcup_{m,j}E_{mj}=\bigcup_{m}F_{m}$, 则
 

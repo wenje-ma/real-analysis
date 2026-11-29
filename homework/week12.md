@@ -10,7 +10,7 @@
 
 > **定理 14.0.7 (有界变差函数的基本性质)**
 > 
-> 设 $f,g\in{}BV\left(\left[a,b\right]\right)$, 则: (1) $BV\left(\left[a,b\right]\right)$ 构成一个线性空间; (2) $f$ 为有界函数; (3) 若 $f$ 满足利普希茨条件, 则 $f\in{}BV\left(\left[a,b\right]\right)$; (4) 单调函数必为有界变差函数.
+> 设 $f,g\in{}BV\left(\left[a,b\right]\right)$, 则: (1) $BV\left(\left[a,b\right]\right)$ 构成一个线性空间; (2) $f$ 为有界函数; (3) 若 $f$ 满足 Lipschitz 条件, 则 $f\in{}BV\left(\left[a,b\right]\right)$; (4) 单调函数必为有界变差函数.
 
 > **定义 15.0.11 (绝对连续性)**
 > 
@@ -22,7 +22,7 @@
 
 > **定理 15.0.16 (函数类的包含关系)**
 > 
-> 有以下严格包含关系: $C^{1}\left(\left[a,b\right]\right)\subset$ 利普希茨 $\subset{}AC\left(\left[a,b\right]\right)\subset{}BV\left(\left[a,b\right]\right)\subset$ 有界函数.
+> 有以下严格包含关系: $C^{1}\left(\left[a,b\right]\right)\subset$ Lipschitz $\subset{}AC\left(\left[a,b\right]\right)\subset{}BV\left(\left[a,b\right]\right)\subset$ 有界函数.
 
 ## 1
 
@@ -42,7 +42,7 @@ $$
 
 其中最后一个等式由 $\left|h\sin\left(h^{-1}\right)\right|\le\left|h\right|\to0$ 得; 同理 $G'\left(0\right)=\lim_{h\to0}\frac{h^{2}\sin\left(h^{-2}\right)}{h}=\lim_{h\to0}h\sin\left(h^{-2}\right)=0$. 故 $F,G$ 在 $\mathbb{R}$ 上处处可微 (含 $x=0$).
 
-(b). 先证 $F\in{}BV\left(\left[-1,1\right]\right)$. 由 (a), 对 $x\ne0$, $\left|F'\left(x\right)\right|=\left|2x\sin\left(x^{-1}\right)-\cos\left(x^{-1}\right)\right|\le2\left|x\right|+1\le3$. 故 $F'$ 在 $\left[-1,1\right]$ 上有界. 由中值定理, $\left|F\left(x\right)-F\left(y\right)\right|\le3\left|x-y\right|$, 即 $F$ 满足利普希茨条件, 由**定理 14.0.7 (有界变差函数的基本性质)** (3), $F\in{}BV\left(\left[-1,1\right]\right)$.
+(b). 先证 $F\in{}BV\left(\left[-1,1\right]\right)$. 由 (a), 对 $x\ne0$, $\left|F'\left(x\right)\right|=\left|2x\sin\left(x^{-1}\right)-\cos\left(x^{-1}\right)\right|\le2\left|x\right|+1\le3$. 故 $F'$ 在 $\left[-1,1\right]$ 上有界. 由中值定理, $\left|F\left(x\right)-F\left(y\right)\right|\le3\left|x-y\right|$, 即 $F$ 满足 Lipschitz 条件, 由**定理 14.0.7 (有界变差函数的基本性质)** (3), $F\in{}BV\left(\left[-1,1\right]\right)$.
 
 再证 $G\notin{}BV\left(\left[-1,1\right]\right)$. 取 $x_{k}=\frac{1}{\sqrt{\pi/2+k\pi}}$ ($k=0,1,2,\dots$), 则 $x_{k}\downarrow0$, 且 $\sin\left(x_{k}^{-2}\right)=\sin\left(\pi/2+k\pi\right)=\left(-1\right)^{k}$, 故 $G\left(x_{k}\right)=\left(-1\right)^{k}x_{k}^{2}$. 对分划 $0<{}x_{N}<\cdots<{}x_{0}$ (以及端点 $0$), 由交替符号,
 
@@ -108,7 +108,7 @@ $\blacksquare$
 
 ### 解答 4
 
-设 $\mu_{F_{j}}$ 是 $F_{j}$ 对应的斯蒂尔杰斯测度, $\mu_{F}$ 是 $F=\sum_{j}F_{j}$ 对应的斯蒂尔杰斯测度 (归一化的有界变差 $NBV$ 与斯蒂尔杰斯测度). 因 $\sum_{j}F_{j}$ 收敛且各项非负, 由斯蒂尔杰斯测度的可数可加性, $\mu_{F}=\sum_{j}\mu_{F_{j}}$. 由**推论 13.4.5 (单调函数几乎处处可导)** 及单调函数的导数即其斯蒂尔杰斯测度关于勒贝格测度的拉东-尼科迪姆导数, 对 $m$-几乎每个 $x$, $F_{j}'\left(x\right)=\frac{\mathrm{d}\mu_{F_{j}}}{\mathrm{d}m}\left(x\right)$; 同理 $F'\left(x\right)=\frac{\mathrm{d}\mu_{F}}{\mathrm{d}m}\left(x\right)$. 于是由**性质 11.5.6 (拉东-尼科迪姆导数的线性性)** (逐次两两相加),
+设 $\mu_{F_{j}}$ 是 $F_{j}$ 对应的 Stieltjes 测度, $\mu_{F}$ 是 $F=\sum_{j}F_{j}$ 对应的 Stieltjes 测度 (归一化的有界变差 $NBV$ 与 Stieltjes 测度). 因 $\sum_{j}F_{j}$ 收敛且各项非负, 由 Stieltjes 测度的可数可加性, $\mu_{F}=\sum_{j}\mu_{F_{j}}$. 由**推论 13.4.5 (单调函数几乎处处可导)** 及单调函数的导数即其 Stieltjes 测度关于 Lebesgue 测度的 Radon-Nikodym 导数, 对 $m$-几乎每个 $x$, $F_{j}'\left(x\right)=\frac{\mathrm{d}\mu_{F_{j}}}{\mathrm{d}m}\left(x\right)$; 同理 $F'\left(x\right)=\frac{\mathrm{d}\mu_{F}}{\mathrm{d}m}\left(x\right)$. 于是由**性质 11.5.6 (Radon-Nikodym 导数的线性性)** (逐次两两相加),
 
 $$
 \frac{\mathrm{d}\mu_{F}}{\mathrm{d}m}\left(x\right)=\frac{\mathrm{d}\left(\sum_{j}\mu_{F_{j}}\right)}{\mathrm{d}m}\left(x\right)=\sum_{j}\frac{\mathrm{d}\mu_{F_{j}}}{\mathrm{d}m}\left(x\right)=\sum_{j}F_{j}'\left(x\right),
@@ -128,7 +128,7 @@ $\blacksquare$
 
 (c) 若 $F$ 凸且 $t_{0}\in\left(a,b\right)$, 则存在 $\beta\in\mathbb{R}$ 使 $F\left(t\right)-F\left(t_{0}\right)\ge\beta\left(t-t_{0}\right)$ 对所有 $t\in\left(a,b\right)$ 成立;
 
-(d) (延森不等式) 若 $\left(X,\mathcal{M},\mu\right)$ 是测度空间且 $\mu\left(X\right)=1$, $g:X\to\left(a,b\right)\in{}L^{1}\left(\mu\right)$, $F$ 在 $\left(a,b\right)$ 上凸, 则 $F\left(\int{}g\,\mathrm{d}\mu\right)\le\int{}F\circ{}g\,\mathrm{d}\mu$.
+(d) (Jensen 不等式) 若 $\left(X,\mathcal{M},\mu\right)$ 是测度空间且 $\mu\left(X\right)=1$, $g:X\to\left(a,b\right)\in{}L^{1}\left(\mu\right)$, $F$ 在 $\left(a,b\right)$ 上凸, 则 $F\left(\int{}g\,\mathrm{d}\mu\right)\le\int{}F\circ{}g\,\mathrm{d}\mu$.
 
 ### 解答 5
 
@@ -152,7 +152,7 @@ $$
 
 再证 $\Leftarrow$. 任取 $s<{}t$, $\lambda\in\left(0,1\right)$, 令 $u=\lambda{}s+\left(1-\lambda\right)t$, 则 $s<{}u<{}t$. 在题设不等式 (a) 中取 $s'=u$, $t'=t$, 满足 $s\le{}s'<{}t'$ 且 $s<{}t\le{}t'$, 得 $\frac{F\left(u\right)-F\left(s\right)}{u-s}\le\frac{F\left(t\right)-F\left(u\right)}{t-u}$. 由 $u=\lambda{}s+\left(1-\lambda\right)t$, 有 $u-s=\lambda\left(t-s\right)$, $t-u=\left(1-\lambda\right)\left(t-s\right)$. 代入整理得 $F\left(u\right)\le\lambda{}F\left(s\right)+\left(1-\lambda\right)F\left(t\right)$, 即 $F$ 凸. 合并即得 (a).
 
-(b). 先证 $\Rightarrow$. 设 $F$ 凸, 取紧子区间 $\left[\alpha,\beta\right]\subset\left(a,b\right)$. 由 (a) 的差商单调性, 对 $\alpha\le{}x<{}y\le\beta$, $S\left(\alpha,x\right)\le{}S\left(x,y\right)\le{}S\left(y,\beta\right)$ (三点斜率递增), 而 $S\left(\alpha,x\right)\ge{}S\left(\alpha,\beta\right)$ (差商关于右端点递增) 且 $S\left(y,\beta\right)\le{}S\left(\alpha,\beta\right)$ (差商关于左端点递减), 故 $\left|S\left(x,y\right)\right|\le{}S\left(\alpha,\beta\right)<\infty$. 于是 $F$ 在 $\left[\alpha,\beta\right]$ 上满足利普希茨条件 (利普希茨常数为 $S\left(\alpha,\beta\right)$), 由**定理 15.0.16 (函数类的包含关系)**, $F\in{}AC\left(\left[\alpha,\beta\right]\right)$. 又 $F'$ 处处存在 (凸函数) 且为差商的极限, 由 (a) 差商关于左端点单调, 得 $F'$ 递增.
+(b). 先证 $\Rightarrow$. 设 $F$ 凸, 取紧子区间 $\left[\alpha,\beta\right]\subset\left(a,b\right)$. 由 (a) 的差商单调性, 对 $\alpha\le{}x<{}y\le\beta$, $S\left(\alpha,x\right)\le{}S\left(x,y\right)\le{}S\left(y,\beta\right)$ (三点斜率递增), 而 $S\left(\alpha,x\right)\ge{}S\left(\alpha,\beta\right)$ (差商关于右端点递增) 且 $S\left(y,\beta\right)\le{}S\left(\alpha,\beta\right)$ (差商关于左端点递减), 故 $\left|S\left(x,y\right)\right|\le{}S\left(\alpha,\beta\right)<\infty$. 于是 $F$ 在 $\left[\alpha,\beta\right]$ 上满足 Lipschitz 条件 (Lipschitz 常数为 $S\left(\alpha,\beta\right)$), 由**定理 15.0.16 (函数类的包含关系)**, $F\in{}AC\left(\left[\alpha,\beta\right]\right)$. 又 $F'$ 处处存在 (凸函数) 且为差商的极限, 由 (a) 差商关于左端点单调, 得 $F'$ 递增.
 
 再证 $\Leftarrow$. 设 $F$ 在 $\left(a,b\right)$ 的每个紧子区间上绝对连续且 $F'$ 递增. 由**定理 15.0.14 (绝对连续的等价刻画)**, 对任意 $s<{}t\in\left(a,b\right)$ 与中间点 $u$, 有 $F\left(u\right)-F\left(s\right)=\int_{s}^{u}F'$, $F\left(t\right)-F\left(u\right)=\int_{u}^{t}F'$. 因 $F'$ 在 $\left(s,u\right)$ 上的值不超过其在 $\left(u,t\right)$ 上的值, 平均化得 $\frac{1}{u-s}\int_{s}^{u}F'\le\frac{1}{t-u}\int_{u}^{t}F'$, 即 $S\left(s,u\right)\le{}S\left(u,t\right)$. 取 $u=\lambda{}s+\left(1-\lambda\right)t$ 并整理 (同 (a) 的 $\Leftarrow$), 得 $F\left(u\right)\le\lambda{}F\left(s\right)+\left(1-\lambda\right)F\left(t\right)$, 即 $F$ 凸. 合并即得 (b).
 

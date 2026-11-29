@@ -1,6 +1,6 @@
 # week11
 
-> **定理 10.2.2 (托内利定理)**
+> **定理 10.2.2 (Tonelli 定理)**
 > 
 > 如果 $f:X\times{}Y\to\left[0,\infty\right]$ 是 $\mathcal{A}\otimes\mathcal{B}$-可测的, 则
 
@@ -16,9 +16,9 @@
 > 
 > 设 $\mu$ 是正测度, $\nu$ 是符号测度. 称 $\nu$ 关于 $\mu$ 绝对连续 (记为 $\nu\ll\mu$), 若对任意 $E\in\mathcal{F}$ 有 $\mu\left(E\right)=0\Rightarrow\nu\left(E\right)=0$.
 
-> **定理 11.5.5 (拉东-尼科迪姆定理)**
+> **定理 11.5.5 (Radon-Nikodym 定理)**
 > 
-> 设 $\mu$ 是 $\sigma$-有限正测度, $\nu$ 是符号测度且 $\nu\ll\mu$, 则存在可测函数 $f:X\to\mathbb{R}$ 使得 $\nu\left(E\right)=\int_{E}f\,\mathrm{d}\mu$ 对一切 $E\in\mathcal{F}$ 成立; 且 $\nu^{+}\left(E\right)=\int_{E}f^{+}\mathrm{d}\mu$, $\nu^{-}\left(E\right)=\int_{E}f^{-}\mathrm{d}\mu$, $\left|\nu\right|\left(E\right)=\int_{E}\left|f\right|\mathrm{d}\mu$. 函数 $f$ 称为 $\nu$ 关于 $\mu$ 的拉东-尼科迪姆导数, 记作 $f=\frac{\mathrm{d}\nu}{\mathrm{d}\mu}$.
+> 设 $\mu$ 是 $\sigma$-有限正测度, $\nu$ 是符号测度且 $\nu\ll\mu$, 则存在可测函数 $f:X\to\mathbb{R}$ 使得 $\nu\left(E\right)=\int_{E}f\,\mathrm{d}\mu$ 对一切 $E\in\mathcal{F}$ 成立; 且 $\nu^{+}\left(E\right)=\int_{E}f^{+}\mathrm{d}\mu$, $\nu^{-}\left(E\right)=\int_{E}f^{-}\mathrm{d}\mu$, $\left|\nu\right|\left(E\right)=\int_{E}\left|f\right|\mathrm{d}\mu$. 函数 $f$ 称为 $\nu$ 关于 $\mu$ 的 Radon-Nikodym 导数, 记作 $f=\frac{\mathrm{d}\nu}{\mathrm{d}\mu}$.
 
 > **定义 14.0.6 (有界变差函数)**
 > 
@@ -26,7 +26,7 @@
 
 > **定理 14.0.7 (有界变差函数的基本性质)**
 > 
-> 设 $f,g\in{}BV\left(\left[a,b\right]\right)$, 则: (1) $BV\left(\left[a,b\right]\right)$ 构成一个线性空间; (2) $f$ 为有界函数; (3) 若 $f$ 满足利普希茨条件, 则 $f\in{}BV\left(\left[a,b\right]\right)$; (4) 单调函数必为有界变差函数.
+> 设 $f,g\in{}BV\left(\left[a,b\right]\right)$, 则: (1) $BV\left(\left[a,b\right]\right)$ 构成一个线性空间; (2) $f$ 为有界函数; (3) 若 $f$ 满足 Lipschitz 条件, 则 $f\in{}BV\left(\left[a,b\right]\right)$; (4) 单调函数必为有界变差函数.
 
 > **定理 14.0.10 (有界变差函数的间断点性质)**
 > 
@@ -38,7 +38,7 @@
 
 ### 解答 3
 
-按**定义 11.1.1 (符号测度)**, 对 $E\in\mathcal{N}$, 定义 $\nu_{0}\left(E\right):=\int_{E}f\,\mathrm{d}\mu$. 则 $\nu_{0}$ 是 $\mathcal{N}$ 上的符号测度: 有限可加性与可数可加性由 $\mu$ 的可数可加性及 $f$ 的可积性 (控制收敛) 保证, 且 $\left|\nu_{0}\left(E\right)\right|\le\int_{E}\left|f\right|\mathrm{d}\mu\le\int\left|f\right|\mathrm{d}\mu<\infty$, 故 $\nu_{0}$ 有限. 又 $\nu_{0}\ll\nu$ (**定义 11.5.1 (绝对连续性)**): 若 $E\in\mathcal{N}$ 且 $\nu\left(E\right)=\mu\left(E\right)=0$, 则 $\nu_{0}\left(E\right)=\int_{E}f\,\mathrm{d}\mu=0$ ($f\in{}L^{1}\left(\mu\right)$, 在零测集上积分为 $0$). 由于 $\nu=\mu|_{\mathcal{N}}$ 是 $\sigma$-有限的 (由 $\mu$ $\sigma$-有限), 由**定理 11.5.5 (拉东-尼科迪姆定理)**, 存在 $\mathcal{N}$-可测函数 $g=\frac{\mathrm{d}\nu_{0}}{\mathrm{d}\nu}\in{}L^{1}\left(\nu\right)$ 使得 $\int_{E}f\,\mathrm{d}\mu=\nu_{0}\left(E\right)=\int_{E}g\,\mathrm{d}\nu$ 对一切 $E\in\mathcal{N}$ 成立.
+按**定义 11.1.1 (符号测度)**, 对 $E\in\mathcal{N}$, 定义 $\nu_{0}\left(E\right):=\int_{E}f\,\mathrm{d}\mu$. 则 $\nu_{0}$ 是 $\mathcal{N}$ 上的符号测度: 有限可加性与可数可加性由 $\mu$ 的可数可加性及 $f$ 的可积性 (控制收敛) 保证, 且 $\left|\nu_{0}\left(E\right)\right|\le\int_{E}\left|f\right|\mathrm{d}\mu\le\int\left|f\right|\mathrm{d}\mu<\infty$, 故 $\nu_{0}$ 有限. 又 $\nu_{0}\ll\nu$ (**定义 11.5.1 (绝对连续性)**): 若 $E\in\mathcal{N}$ 且 $\nu\left(E\right)=\mu\left(E\right)=0$, 则 $\nu_{0}\left(E\right)=\int_{E}f\,\mathrm{d}\mu=0$ ($f\in{}L^{1}\left(\mu\right)$, 在零测集上积分为 $0$). 由于 $\nu=\mu|_{\mathcal{N}}$ 是 $\sigma$-有限的 (由 $\mu$ $\sigma$-有限), 由**定理 11.5.5 (Radon-Nikodym 定理)**, 存在 $\mathcal{N}$-可测函数 $g=\frac{\mathrm{d}\nu_{0}}{\mathrm{d}\nu}\in{}L^{1}\left(\nu\right)$ 使得 $\int_{E}f\,\mathrm{d}\mu=\nu_{0}\left(E\right)=\int_{E}g\,\mathrm{d}\nu$ 对一切 $E\in\mathcal{N}$ 成立.
 
 若 $g'\in{}L^{1}\left(\nu\right)$ 也满足同样等式, 则 $\int_{E}\left(g-g'\right)\mathrm{d}\nu=0$ 对一切 $E\in\mathcal{N}$. 取 $E=\left\{g>g'\right\}\in\mathcal{N}$, 因 $g-g'\in{}L^{1}\left(\nu\right)$ 且 $\int_{\left\{g>g'\right\}}\left(g-g'\right)\mathrm{d}\nu=0$, 由非负函数积分为零则几乎处处为零, 得 $g=g'$ $\nu$-几乎处处于 $\left\{g>g'\right\}$ 上; 同理于 $\left\{g<{}g'\right\}$ 上. 故 $g=g'$ $\nu$-几乎处处.
 
@@ -50,7 +50,7 @@ $\blacksquare$
 
 ### 解答 4
 
-记 $Hf$ 为哈代-利特尔伍德极大函数 (哈代-利特尔伍德极大函数). 因 $f\ne0$ 且 $f\in{}L^{1}\left(\mathbb{R}^{n}\right)$, 存在球 $K$ (取某个紧集即可) 使 $\int_{K}\left|f\right|\mathrm{d}y>0$; 否则 $\left|\int_{K}f\right|$ 全为零将推出 $f=0$ 几乎处处, 矛盾. 记 $c=\int_{K}\left|f\right|\mathrm{d}y>0$, 并取 $R>0$ 使 $K\subset{}B\left(0,R\right)$ (即 $\sup_{y\in{}K}\left|y\right|<{}R$). 对 $\left|x\right|>R$, 因 $K\subset{}B\left(0,R\right)$ 且 $R<\left|x\right|$, 有 $K\subset{}B\left(x,2\left|x\right|\right)$. 于是由极大函数定义与球体积公式,
+记 $Hf$ 为 Hardy-Littlewood 极大函数 (Hardy-Littlewood 极大函数). 因 $f\ne0$ 且 $f\in{}L^{1}\left(\mathbb{R}^{n}\right)$, 存在球 $K$ (取某个紧集即可) 使 $\int_{K}\left|f\right|\mathrm{d}y>0$; 否则 $\left|\int_{K}f\right|$ 全为零将推出 $f=0$ 几乎处处, 矛盾. 记 $c=\int_{K}\left|f\right|\mathrm{d}y>0$, 并取 $R>0$ 使 $K\subset{}B\left(0,R\right)$ (即 $\sup_{y\in{}K}\left|y\right|<{}R$). 对 $\left|x\right|>R$, 因 $K\subset{}B\left(0,R\right)$ 且 $R<\left|x\right|$, 有 $K\subset{}B\left(x,2\left|x\right|\right)$. 于是由极大函数定义与球体积公式,
 
 $$
 Hf\left(x\right)\ge\frac{1}{\left|B\left(x,2\left|x\right|\right)\right|}\int_{B\left(x,2\left|x\right|\right)}\left|f\right|\mathrm{d}y\ge\frac{1}{\left|B\left(x,2\left|x\right|\right)\right|}\int_{K}\left|f\right|\mathrm{d}y=\frac{c}{C_{n}\left(2\left|x\right|\right)^{n}}=\frac{c}{2^{n}C_{n}}\left|x\right|^{-n}.
@@ -64,7 +64,7 @@ $\blacksquare$
 
 ## 5
 
-哈代-利特尔伍德极大函数的一个有用变体是 $H^{*}f\left(x\right)=\sup\left\{\frac{1}{m\left(B\right)}\int_{B}\left|f\left(y\right)\right|\mathrm{d}y:B\text{~是球},x\in{}B\right\}$. 证明 $Hf\le{}H^{*}f\le2^{n}Hf$.
+Hardy-Littlewood 极大函数的一个有用变体是 $H^{*}f\left(x\right)=\sup\left\{\frac{1}{m\left(B\right)}\int_{B}\left|f\left(y\right)\right|\mathrm{d}y:B\text{~是球},x\in{}B\right\}$. 证明 $Hf\le{}H^{*}f\le2^{n}Hf$.
 
 ### 解答 5
 
@@ -82,13 +82,13 @@ $\blacksquare$
 
 ## 6
 
-若 $\lambda$ 和 $\mu$ 是 $\mathbb{R}^{n}$ 上正且相互奇异的博雷尔测度, 且 $\lambda+\mu$ 正则, 则 $\lambda$ 和 $\mu$ 均正则.
+若 $\lambda$ 和 $\mu$ 是 $\mathbb{R}^{n}$ 上正且相互奇异的 Borel 测度, 且 $\lambda+\mu$ 正则, 则 $\lambda$ 和 $\mu$ 均正则.
 
 ### 解答 6
 
-设 $\nu=\lambda+\mu$. 因 $\lambda\perp\mu$ (**定义 11.4.1 (相互奇异的符号测度)**), 存在博雷尔集 $A$ 使 $\mu\left(A\right)=0$ 且 $\lambda\left(A^{c}\right)=0$.
+设 $\nu=\lambda+\mu$. 因 $\lambda\perp\mu$ (**定义 11.4.1 (相互奇异的符号测度)**), 存在 Borel 集 $A$ 使 $\mu\left(A\right)=0$ 且 $\lambda\left(A^{c}\right)=0$.
 
-正则性的条件 (1). 对任意紧集 $K$, 由 $\lambda,\mu\ge0$ 及 $\nu$ 正则 (正则博雷尔测度), $\lambda\left(K\right)\le\nu\left(K\right)<\infty$, 同理 $\mu\left(K\right)<\infty$.
+正则性的条件 (1). 对任意紧集 $K$, 由 $\lambda,\mu\ge0$ 及 $\nu$ 正则 (正则 Borel 测度), $\lambda\left(K\right)\le\nu\left(K\right)<\infty$, 同理 $\mu\left(K\right)<\infty$.
 
 正则性的条件 (2) 对 $\lambda$. 先注意对任意 $E\in\mathcal{B}\left(\mathbb{R}^{n}\right)$, $\lambda\left(E\right)=\lambda\left(E\cap{}A\right)=\nu\left(E\cap{}A\right)$, 其中第二式用到 $\mu\left(E\cap{}A\right)\le\mu\left(A\right)=0$; 同理 $\mu\left(E\right)=\nu\left(E\cap{}A^{c}\right)$.
 

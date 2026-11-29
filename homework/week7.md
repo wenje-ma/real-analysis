@@ -16,13 +16,13 @@
 > 
 > 设 $X$ 是非空集合, $\mathcal{E}\subset\mathcal{P}\left(X\right)$ 是一个代数. 函数 $\mu_{0}:\mathcal{E}\to\left[0,+\infty\right]$ 称为一个准测度, 如果 $\mu_{0}\left(\emptyset\right)=0$, 且若 $\left\{E_{n}\right\}_{n=1}^{\infty}\subset\mathcal{E}$ 两两不交且 $\bigcup_{n=1}^{\infty}E_{n}\in\mathcal{E}$, 则 $\mu_{0}\left(\bigcup_{n=1}^{\infty}E_{n}\right)=\sum_{n=1}^{\infty}\mu_{0}\left(E_{n}\right)$.
 
-> **定理 6.3.3 (卡拉西奥多里定理)**
+> **定理 6.3.3 (Carathéodory 定理)**
 > 
 > 设 $\mu^{*}$ 是 $X$ 上的外测度, 则: (1) $\mathcal{M}$ 是一个 $\sigma$-代数; (2) $\mu^{*}|_{\mathcal{M}}$ 是一个完备测度; (3) 如果 $\mu^{*}$ 是由准测度 $\mu_{0}$ 生成的, 且 $\mu_{0}$ 是 $\sigma$-有限的, 则 $\mu^{*}|_{\mathcal{M}}$ 是 $\mu_{0}$ 的唯一延拓.
 
-> **定理 6.4.5 (勒贝格-斯蒂尔杰斯测度的正则性)**
+> **定理 6.4.5 (Lebesgue-Stieltjes 测度的正则性)**
 > 
-> 设 $\mu_{F}$ 是由增右连续函数 $F$ 生成的勒贝格-斯蒂尔杰斯测度, $\mathcal{M}^{*}$ 是 $\mu_{F}$-可测集的 $\sigma$-代数. 若 $E\in\mathcal{M}^{*}$, 则
+> 设 $\mu_{F}$ 是由增右连续函数 $F$ 生成的 Lebesgue-Stieltjes 测度, $\mathcal{M}^{*}$ 是 $\mu_{F}$-可测集的 $\sigma$-代数. 若 $E\in\mathcal{M}^{*}$, 则
 
 > **定理 7.1.8 (实值可测函数的运算封闭性)**
 > 
@@ -40,7 +40,7 @@
 > 
 > 设 $\left\{f_{n}\right\}$ 是一列可测函数, $f$ 是可测函数. 如果对任意 $\varepsilon>0$ 有 $\lim_{n\to\infty}\mu\left(\left\{x:\left|f_{n}\left(x\right)-f\left(x\right)\right|>\varepsilon\right\}\right)=0$, 则称 $\left\{f_{n}\right\}$ 依测度收敛到 $f$, 记作 $f_{n}\xrightarrow{\mu}f$.
 
-> **定理 9.1.15 (叶戈罗夫定理)**
+> **定理 9.1.15 (Egorov 定理)**
 > 
 > 设 $\mu\left(X\right)<\infty$ 且 $f_{n}\to{}f$ 几乎处处. 则对任意 $\delta>0$ 存在可测集 $E\subset{}X$ 使得 $\mu\left(E\right)<\delta$, 且在 $X\setminus{}E$ 上 $f_{n}$ 一致收敛到 $f$. 特别地, 在有限测度空间中, 几乎处处收敛蕴含依测度收敛.
 
@@ -56,7 +56,7 @@
 > 
 > 设 $\left(X,\mathcal{A},\mu\right)$ 和 $\left(Y,\mathcal{B},\nu\right)$ 是 $\sigma$-有限的测度空间. 存在唯一的测度 $\mu\times\nu$ 在 $\left(X\times{}Y,\mathcal{A}\otimes\mathcal{B}\right)$ 上, 使得对所有 $A\in\mathcal{A}$, $B\in\mathcal{B}$ 有 $\left(\mu\times\nu\right)\left(A\times{}B\right)=\mu\left(A\right)\nu\left(B\right)$. 其构造为 $\phi\left(E\right)=\int_{X}\nu\left(E_{x}\right)\mathrm{d}\mu\left(x\right)$ 对 $E\in\mathcal{A}\otimes\mathcal{B}$.
 
-> **定理 10.2.1 (富比尼定理)**
+> **定理 10.2.1 (Fubini 定理)**
 > 
 > 设 $\left(X,\mathcal{A},\mu\right)$ 和 $\left(Y,\mathcal{B},\nu\right)$ 是 $\sigma$-有限的测度空间, $f:X\times{}Y\to\mathbb{R}$ 是 $\mathcal{A}\otimes\mathcal{B}$-可测函数. 若 $f$ 在 $X\times{}Y$ 上可积, 则对几乎所有 $x$, $y\mapsto{}f\left(x,y\right)$ 是 $\nu$-可积的; 对几乎所有 $y$, $x\mapsto{}f\left(x,y\right)$ 是 $\mu$-可积的; 且重积分相等: $\int_{X\times{}Y}f\,\mathrm{d}\left(\mu\times\nu\right)=\int_{X}\left(\int_{Y}f\left(x,y\right)\mathrm{d}\nu\left(y\right)\right)\mathrm{d}\mu\left(x\right)=\int_{Y}\left(\int_{X}f\left(x,y\right)\mathrm{d}\mu\left(x\right)\right)\mathrm{d}\nu\left(y\right)$. ## 1 设 $\mu\left(X\right)<\infty$. 若 $f,g$ 是 $X$ 上的复值可测函数, 定义 $\rho\left(f,g\right)=\int\frac{\left|f-g\right|}{1+\left|f-g\right|}\,\mathrm{d}\mu$. 则 $\rho$ 是可测函数空间 (把几乎处处相等的函数视为同一) 上的一个度量, 且 $f_{n}\to{}f$ 关于此度量收敛当且仅当 $f_{n}\to{}f$ 依测度收敛. 记 $d\left(t\right)=\frac{t}{1+t}$ ($t\ge0$). 由函数 $t\mapsto\frac{t}{1+t}$ 的性质, $d$ 递增且次可加. 被积函数 $\frac{\left|f-g\right|}{1+\left|f-g\right|}=d\left(\left|f-g\right|\right)$ 非负且有界 ($\le1$), 可测, 故可积, $\rho$ 良定义. - $\rho\left(f,g\right)\ge0$; $\rho\left(f,g\right)=0$ 当且仅当 $d\left(\left|f-g\right|\right)=0$ 几乎处处 (由非负可积函数积分为零则几乎处处为零), 当且仅当 $\left|f-g\right|=0$ 几乎处处, 当且仅当 $f=g$ 几乎处处. 因此在把几乎处处相等的函数视为同一的商空间上, $\rho\left(f,g\right)=0$ 当且仅当 $f=g$. - 对称性显然: $\rho\left(f,g\right)=\rho\left(g,f\right)$. - 三角不等式: 由 $\left|f-g\right|\le\left|f-h\right|+\left|h-g\right|$, $d$ 递增且次可加, $$d\left(\left|f-g\right|\right)\le{}d\left(\left|f-h\right|+\left|h-g\right|\right)\le{}d\left(\left|f-h\right|\right)+d\left(\left|h-g\right|\right),$$ 积分得 $\rho\left(f,g\right)\le\rho\left(f,h\right)+\rho\left(h,g\right)$. 故 $\rho$ 是商空间上的度量. 再证收敛等价. 若 $f_{n}\xrightarrow{\mu}f$, 对 $\varepsilon\in\left(0,1\right)$ 有 $$\rho\left(f_{n},f\right)=\int_{\left\{\left|f_{n}-f\right|\le\varepsilon\right\}}d\left(\left|f_{n}-f\right|\right)\mathrm{d}\mu+\int_{\left\{\left|f_{n}-f\right|>\varepsilon\right\}}d\left(\left|f_{n}-f\right|\right)\mathrm{d}\mu\le{}d\left(\varepsilon\right)\mu\left(X\right)+\mu\left(\left\{\left|f_{n}-f\right|>\varepsilon\right\}\right).$$ 由**定义 9.1.3 (依测度收敛)**, 先令 $n\to\infty$ 使第二项 $\to0$ (因 $f_{n}\xrightarrow{\mu}f$), 再令 $\varepsilon\to0$ 使 $d\left(\varepsilon\right)=\frac{\varepsilon}{1+\varepsilon}\to0$, 得 $\rho\left(f_{n},f\right)\to0$. 反之, 若 $\rho\left(f_{n},f\right)\to0$, 因 $d$ 递增, 在 $\left\{\left|f_{n}-f\right|>\varepsilon\right\}$ 上 $d\left(\left|f_{n}-f\right|\right)\ge{}d\left(\varepsilon\right)>0$, 故 $$\rho\left(f_{n},f\right)\ge\int_{\left\{\left|f_{n}-f\right|>\varepsilon\right\}}d\left(\left|f_{n}-f\right|\right)\mathrm{d}\mu\ge{}d\left(\varepsilon\right)\mu\left(\left\{\left|f_{n}-f\right|>\varepsilon\right\}\right),$$ 即 $$\mu\left(\left\{\left|f_{n}-f\right|>\varepsilon\right\}\right)\le\frac{\rho\left(f_{n},f\right)}{d\left(\varepsilon\right)}\to0.$$ 由**定义 9.1.3 (依测度收敛)**, $f_{n}\xrightarrow{\mu}f$. $\blacksquare$
 
@@ -88,11 +88,11 @@ $\blacksquare$
 
 ## 4
 
-(卢津定理) 若 $f:\left[a,b\right]\to\mathbb{C}$ 是勒贝格可测的且 $\varepsilon>0$, 则存在紧集 $E\subset\left[a,b\right]$ 使得 $\mu\left(E^{c}\right)<\varepsilon$ 且 $f|_{E}$ 连续.
+(Luzin 定理) 若 $f:\left[a,b\right]\to\mathbb{C}$ 是 Lebesgue 可测的且 $\varepsilon>0$, 则存在紧集 $E\subset\left[a,b\right]$ 使得 $\mu\left(E^{c}\right)<\varepsilon$ 且 $f|_{E}$ 连续.
 
 ### 解答 4
 
-先证简单函数情形. 设 $\phi=\sum_{j=1}^{N}c_{j}\chi_{A_{j}}$ 是 $\left[a,b\right]$ 上的简单函数, $A_{j}$ 两两不交可测且 $\bigcup_{j}A_{j}=\left[a,b\right]$. 由勒贝格测度的内正则性 (**定理 6.4.5 (勒贝格-斯蒂尔杰斯测度的正则性)**), 对每个 $j$ 取紧集 $K_{j}\subset{}A_{j}$ 使 $m\left(A_{j}\setminus{}K_{j}\right)<\varepsilon/\left(2N\right)$. 令 $K:=\bigcup_{j=1}^{N}K_{j}\subset\left[a,b\right]$, 则 $K$ 紧 (有限个紧集之并), 且
+先证简单函数情形. 设 $\phi=\sum_{j=1}^{N}c_{j}\chi_{A_{j}}$ 是 $\left[a,b\right]$ 上的简单函数, $A_{j}$ 两两不交可测且 $\bigcup_{j}A_{j}=\left[a,b\right]$. 由 Lebesgue 测度的内正则性 (**定理 6.4.5 (Lebesgue-Stieltjes 测度的正则性)**), 对每个 $j$ 取紧集 $K_{j}\subset{}A_{j}$ 使 $m\left(A_{j}\setminus{}K_{j}\right)<\varepsilon/\left(2N\right)$. 令 $K:=\bigcup_{j=1}^{N}K_{j}\subset\left[a,b\right]$, 则 $K$ 紧 (有限个紧集之并), 且
 
 $$
 m\left(\left[a,b\right]\setminus{}K\right)\le\sum_{j=1}^{N}m\left(A_{j}\setminus{}K_{j}\right)<\varepsilon/2.
@@ -100,7 +100,7 @@ $$
 
 因 $K_{j}$ 两两不交且 $\phi$ 在 $K_{j}$ 上为常数 $c_{j}$, $\phi|_{K}$ 连续.
 
-再证一般情形. $f$ 复值, 写 $f=\left(\operatorname{Re}f\right)^{+}-\left(\operatorname{Re}f\right)^{-}+i\left[\left(\operatorname{Im}f\right)^{+}-\left(\operatorname{Im}f\right)^{-}\right]$. 由**定理 7.2.2 (可测函数的构造)** 对每个非负部分取简单函数逐点逼近, 存在简单函数 $\phi_{n}\to{}f$ 处处. 因 $m\left(\left[a,b\right]\right)<\infty$, 由**定理 9.1.15 (叶戈罗夫定理)**, 对 $\varepsilon>0$ 存在可测集 $B\subset\left[a,b\right]$ 使 $m\left(B\right)<\varepsilon/3$ 且 $\phi_{n}\to{}f$ 在 $\left[a,b\right]\setminus{}B$ 上一致收敛. 由简单函数情形, 对每个 $n$ 取紧集 $K_{n}\subset\left[a,b\right]$ 使 $m\left(\left[a,b\right]\setminus{}K_{n}\right)<\varepsilon/\left(3\cdot2^{n}\right)$ 且 $\phi_{n}|_{K_{n}}$ 连续.
+再证一般情形. $f$ 复值, 写 $f=\left(\operatorname{Re}f\right)^{+}-\left(\operatorname{Re}f\right)^{-}+i\left[\left(\operatorname{Im}f\right)^{+}-\left(\operatorname{Im}f\right)^{-}\right]$. 由**定理 7.2.2 (可测函数的构造)** 对每个非负部分取简单函数逐点逼近, 存在简单函数 $\phi_{n}\to{}f$ 处处. 因 $m\left(\left[a,b\right]\right)<\infty$, 由**定理 9.1.15 (Egorov 定理)**, 对 $\varepsilon>0$ 存在可测集 $B\subset\left[a,b\right]$ 使 $m\left(B\right)<\varepsilon/3$ 且 $\phi_{n}\to{}f$ 在 $\left[a,b\right]\setminus{}B$ 上一致收敛. 由简单函数情形, 对每个 $n$ 取紧集 $K_{n}\subset\left[a,b\right]$ 使 $m\left(\left[a,b\right]\setminus{}K_{n}\right)<\varepsilon/\left(3\cdot2^{n}\right)$ 且 $\phi_{n}|_{K_{n}}$ 连续.
 
 令 $E:=\left(\left[a,b\right]\setminus{}B\right)\cap\bigcap_{n=1}^{\infty}K_{n}$. 则 $E$ 是 $\left[a,b\right]$ 中闭集之交, 紧; 且
 
@@ -142,13 +142,13 @@ $$
 
 故 $\pi$ 是 $\mathcal{E}$ 上的准测度 (**定义 6.2.1 (准测度)**).
 
-唯一延拓与乘积测度一致. 由**定义 10.1.1 (乘积 $\sigma$-代数)**, $\mathcal{E}$ 由所有可测矩形生成, 故 $\sigma\left(\mathcal{E}\right)=\mathcal{A}\otimes\mathcal{B}$. 因 $\mu,\nu$ $\sigma$-有限, 可取 $X=\bigcup_{p}X_{p}$, $Y=\bigcup_{q}Y_{q}$ 使 $\mu\left(X_{p}\right),\nu\left(Y_{q}\right)<\infty$, 则矩形 $X_{p}\times{}Y_{q}$ 覆盖 $X\times{}Y$ 且 $\pi\left(X_{p}\times{}Y_{q}\right)<\infty$, 故 $\pi$ 是 $\sigma$-有限的. 由**定理 6.3.3 (卡拉西奥多里定理)** (准测度的唯一延拓), $\pi$ 在 $\sigma\left(\mathcal{E}\right)$ 上有唯一延拓. 该延拓在 $\mathcal{E}$ 上等于 $\pi=\left(\mu\times\nu\right)|_{\mathcal{E}}$, 故在整个 $\sigma\left(\mathcal{E}\right)=\mathcal{A}\otimes\mathcal{B}$ 上等于 $\mu\times\nu$. 即与**定理 10.1.4 (乘积测度的存在唯一性)** 中定义的乘积测度一致.
+唯一延拓与乘积测度一致. 由**定义 10.1.1 (乘积 $\sigma$-代数)**, $\mathcal{E}$ 由所有可测矩形生成, 故 $\sigma\left(\mathcal{E}\right)=\mathcal{A}\otimes\mathcal{B}$. 因 $\mu,\nu$ $\sigma$-有限, 可取 $X=\bigcup_{p}X_{p}$, $Y=\bigcup_{q}Y_{q}$ 使 $\mu\left(X_{p}\right),\nu\left(Y_{q}\right)<\infty$, 则矩形 $X_{p}\times{}Y_{q}$ 覆盖 $X\times{}Y$ 且 $\pi\left(X_{p}\times{}Y_{q}\right)<\infty$, 故 $\pi$ 是 $\sigma$-有限的. 由**定理 6.3.3 (Carathéodory 定理)** (准测度的唯一延拓), $\pi$ 在 $\sigma\left(\mathcal{E}\right)$ 上有唯一延拓. 该延拓在 $\mathcal{E}$ 上等于 $\pi=\left(\mu\times\nu\right)|_{\mathcal{E}}$, 故在整个 $\sigma\left(\mathcal{E}\right)=\mathcal{A}\otimes\mathcal{B}$ 上等于 $\mu\times\nu$. 即与**定理 10.1.4 (乘积测度的存在唯一性)** 中定义的乘积测度一致.
 
 $\blacksquare$
 
 ## 6
 
-设 $X=Y=\left[0,1\right]$, $\mathcal{M}=\mathcal{N}=\mathcal{B}_{\left[0,1\right]}$, $\mu$ 是勒贝格测度, $\nu$ 是计数测度. 若 $D=\left\{\left(x,x\right):x\in\left[0,1\right]\right\}$ 是 $X\times{}Y$ 中的对角线, 则 $\iint\chi_{D}\,\mathrm{d}\mu\,\mathrm{d}\nu$, $\iint\chi_{D}\,\mathrm{d}\nu\,\mathrm{d}\mu$ 与 $\int\chi_{D}\,\mathrm{d}\left(\mu\times\nu\right)$ 不全相等.
+设 $X=Y=\left[0,1\right]$, $\mathcal{M}=\mathcal{N}=\mathcal{B}_{\left[0,1\right]}$, $\mu$ 是 Lebesgue 测度, $\nu$ 是计数测度. 若 $D=\left\{\left(x,x\right):x\in\left[0,1\right]\right\}$ 是 $X\times{}Y$ 中的对角线, 则 $\iint\chi_{D}\,\mathrm{d}\mu\,\mathrm{d}\nu$, $\iint\chi_{D}\,\mathrm{d}\nu\,\mathrm{d}\mu$ 与 $\int\chi_{D}\,\mathrm{d}\left(\mu\times\nu\right)$ 不全相等.
 
 ### 解答 6
 
@@ -160,7 +160,7 @@ $$
 \int_{X}\chi_{D}\left(x,y\right)\mathrm{d}\mu\left(x\right)=\mu\left(\left\{x:\left(x,y\right)\in{}D\right\}\right)=\mu\left(\left\{y\right\}\right)=0,
 $$
 
-因勒贝格测度下单点集为零测集. 故 $\iint\chi_{D}\,\mathrm{d}\mu\,\mathrm{d}\nu=\int_{Y}0\,\mathrm{d}\nu=0$.
+因 Lebesgue 测度下单点集为零测集. 故 $\iint\chi_{D}\,\mathrm{d}\mu\,\mathrm{d}\nu=\int_{Y}0\,\mathrm{d}\nu=0$.
 
 再算 $\iint\chi_{D}\,\mathrm{d}\nu\,\mathrm{d}\mu$ (内层按 $\nu$ 积分). 对固定 $x$,
 
@@ -176,7 +176,7 @@ $$
 \int\chi_{D}\,\mathrm{d}\left(\mu\times\nu\right)=\left(\mu\times\nu\right)\left(D\right)=\int_{X}\nu\left(D_{x}\right)\mathrm{d}\mu\left(x\right)=\int_{X}\nu\left(\left\{x\right\}\right)\mathrm{d}\mu\left(x\right)=\int_{X}1\,\mathrm{d}\mu\left(x\right)=1.
 $$
 
-故三个积分分别为 $0$, $1$, $1$, 不全相等; 特别 $\iint\chi_{D}\,\mathrm{d}\mu\,\mathrm{d}\nu=0\ne1=\iint\chi_{D}\,\mathrm{d}\nu\,\mathrm{d}\mu$. 原因是 $\nu$ 非 $\sigma$-有限, **定理 10.2.1 (富比尼定理)** 的 $\sigma$-有限假设不满足, 故乘积积分与先对 $\mu$ 积分的迭代积分不一致.
+故三个积分分别为 $0$, $1$, $1$, 不全相等; 特别 $\iint\chi_{D}\,\mathrm{d}\mu\,\mathrm{d}\nu=0\ne1=\iint\chi_{D}\,\mathrm{d}\nu\,\mathrm{d}\mu$. 原因是 $\nu$ 非 $\sigma$-有限, **定理 10.2.1 (Fubini 定理)** 的 $\sigma$-有限假设不满足, 故乘积积分与先对 $\mu$ 积分的迭代积分不一致.
 
 $\blacksquare$
 
@@ -186,7 +186,7 @@ $\blacksquare$
 
 ### 解答 2
 
-可测性. 考虑映射 $T:X\times\left[0,\infty\right]\to\left[0,\infty\right]\times\left[0,\infty\right]$, $T\left(x,y\right)=\left(f\left(x\right),y\right)$. 由**命题 7.1.7 (乘积空间的可测性)**, $T$ 可测当且仅当其坐标函数可测; 坐标函数 $\left(x,y\right)\mapsto{}f\left(x\right)=f\circ{}p_{1}$ 可测 (因 $f$ 可测), $\left(x,y\right)\mapsto{}y=p_{2}$ 连续可测. 故 $T$ 可测. 又 $\Phi\left(z,y\right)=z-y$ 连续, 博雷尔可测. 由**命题 7.1.5 (复合保持可测性)**, $\left(x,y\right)\mapsto{}f\left(x\right)-y=\Phi\circ{}T$ 可测. 因
+可测性. 考虑映射 $T:X\times\left[0,\infty\right]\to\left[0,\infty\right]\times\left[0,\infty\right]$, $T\left(x,y\right)=\left(f\left(x\right),y\right)$. 由**命题 7.1.7 (乘积空间的可测性)**, $T$ 可测当且仅当其坐标函数可测; 坐标函数 $\left(x,y\right)\mapsto{}f\left(x\right)=f\circ{}p_{1}$ 可测 (因 $f$ 可测), $\left(x,y\right)\mapsto{}y=p_{2}$ 连续可测. 故 $T$ 可测. 又 $\Phi\left(z,y\right)=z-y$ 连续, Borel 可测. 由**命题 7.1.5 (复合保持可测性)**, $\left(x,y\right)\mapsto{}f\left(x\right)-y=\Phi\circ{}T$ 可测. 因
 
 $$
 G_{f}=\left\{\left(x,y\right):f\left(x\right)-y\ge0\right\}=\left(f-y\right)^{-1}\left(\left[0,\infty\right]\right),
@@ -194,13 +194,13 @@ $$
 
 是可测函数的原像, 由**定义 10.1.1 (乘积 $\sigma$-代数)**, $G_{f}\in\mathcal{M}\otimes\mathcal{B}_{\mathbb{R}}$.
 
-测度值. 由**定理 10.2.2 (托内利定理)** (非负特征函数, $\mu\times{}m$ $\sigma$-有限),
+测度值. 由**定理 10.2.2 (Tonelli 定理)** (非负特征函数, $\mu\times{}m$ $\sigma$-有限),
 
 $$
 \left(\mu\times{}m\right)\left(G_{f}\right)=\int_{X}m\left(\left(G_{f}\right)_{x}\right)\mathrm{d}\mu\left(x\right),
 $$
 
-其中 $\left(G_{f}\right)_{x}=\left\{y\in\left[0,\infty\right]:y\le{}f\left(x\right)\right\}=\left[0,f\left(x\right)\right]$, 勒贝格测度 $m\left(\left[0,f\left(x\right)\right]\right)=f\left(x\right)$. 故 $\left(\mu\times{}m\right)\left(G_{f}\right)=\int_{X}f\left(x\right)\mathrm{d}\mu\left(x\right)$.
+其中 $\left(G_{f}\right)_{x}=\left\{y\in\left[0,\infty\right]:y\le{}f\left(x\right)\right\}=\left[0,f\left(x\right)\right]$, Lebesgue 测度 $m\left(\left[0,f\left(x\right)\right]\right)=f\left(x\right)$. 故 $\left(\mu\times{}m\right)\left(G_{f}\right)=\int_{X}f\left(x\right)\mathrm{d}\mu\left(x\right)$.
 
 若把 $y\le{}f\left(x\right)$ 换成 $y<{}f\left(x\right)$, 则 $\left(G_{f}\right)_{x}=\left[0,f\left(x\right)\right)$, 仍有 $m=f\left(x\right)$, 结论不变.
 

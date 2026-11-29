@@ -4,17 +4,17 @@
 > 
 > 设 $X$ 非空, $\mathcal{F}\subset\mathcal{P}\left(X\right)$. 称 $\mathcal{F}$ 为 $X$ 上的一个 $\sigma$-代数, 若满足: (1) $X\in\mathcal{F}$; (2) 对补运算封闭: $A\in\mathcal{F}\Rightarrow{}A^{c}\in\mathcal{F}$; (3) 对可数并封闭: $\left\{A_{n}\right\}_{n=1}^{\infty}\subset\mathcal{F}\Rightarrow\bigcup_{n=1}^{\infty}A_{n}\in\mathcal{F}$.
 
-> **定义 4.3.2 (博雷尔 $\sigma$-代数)**
+> **定义 4.3.2 (Borel $\sigma$-代数)**
 > 
-> 设 $\left(X,\tau\right)$ 是拓扑空间, 由所有开集生成的 $\sigma$-代数称为博雷尔 $\sigma$-代数, 记作 $\mathcal{B}\left(X\right)$, 其中元素称为博雷尔集.
+> 设 $\left(X,\tau\right)$ 是拓扑空间, 由所有开集生成的 $\sigma$-代数称为 Borel $\sigma$-代数, 记作 $\mathcal{B}\left(X\right)$, 其中元素称为 Borel 集.
 
 > **定义 4.5.2 (乘积 $\sigma$-代数)**
 > 
 > 乘积 $\sigma$-代数 $\mathcal{F}\otimes\mathcal{G}$ 是包含所有可测矩形的最小 $\sigma$-代数: $\mathcal{F}\otimes\mathcal{G}:=\sigma\left(\left\{A\times{}B:A\in\mathcal{F},B\in\mathcal{G}\right\}\right)$.
 
-> **定理 4.5.4 (博雷尔集的乘积)**
+> **定理 4.5.4 (Borel 集的乘积)**
 > 
-> 对欧氏空间中的博雷尔 $\sigma$-代数, 有
+> 对 Euclid 空间中的 Borel $\sigma$-代数, 有
 
 > **定义 5.1.2 (测度)**
 > 
@@ -32,7 +32,7 @@
 > 
 > 设 $\mathcal{E}\subset\mathcal{P}\left(X\right)$ 是一个覆盖类, $\mu_{0}:\mathcal{E}\to\left[0,+\infty\right]$ 是一个准测度. 对任意 $A\subset{}X$, 定义
 
-> **定义 6.3.1 (卡拉西奥多里条件)**
+> **定义 6.3.1 (Carathéodory 条件)**
 > 
 > 设 $\mu^{*}$ 是 $X$ 上的外测度. 子集 $A\subset{}X$ 称为 $\mu^{*}$-可测的, 若对任意 $T\subset{}X$ 有
 
@@ -44,21 +44,21 @@
 > 
 > 设 $F:\mathbb{R}\to\mathbb{R}$ 为增的右连续函数. 对于不交区间 $\left(a_{i},b_{i}\right]$, $i=1,\dots,n$, 定义 $\mu_{0}\left(\bigcup_{i=1}^{n}\left(a_{i},b_{i}\right]\right):=\sum_{i=1}^{n}\left[F\left(b_{i}\right)-F\left(a_{i}\right)\right]$, 并令 $\mu_{0}\left(\emptyset\right)=0$. 则 $\mu_{0}$ 为 $\mathcal{E}$ 上的准测度.
 
-> **定理 6.4.5 (勒贝格-斯蒂尔杰斯测度的正则性)**
+> **定理 6.4.5 (Lebesgue-Stieltjes 测度的正则性)**
 > 
-> 设 $\mu_{F}$ 是由增右连续函数 $F$ 生成的勒贝格-斯蒂尔杰斯测度, $\mathcal{M}^{*}$ 是 $\mu_{F}$-可测集的 $\sigma$-代数. 若 $E\in\mathcal{M}^{*}$, 则
+> 设 $\mu_{F}$ 是由增右连续函数 $F$ 生成的 Lebesgue-Stieltjes 测度, $\mathcal{M}^{*}$ 是 $\mu_{F}$-可测集的 $\sigma$-代数. 若 $E\in\mathcal{M}^{*}$, 则
 
-> **定义 6.4.6 (勒贝格测度)**
+> **定义 6.4.6 (Lebesgue 测度)**
 > 
-> 由 $F\left(x\right)=x$ 生成的测度称为勒贝格测度, 记作 $m$; 相应外测度定义的可测集称为勒贝格可测集, 全体记作 $\mathcal{L}$.
+> 由 $F\left(x\right)=x$ 生成的测度称为 Lebesgue 测度, 记作 $m$; 相应外测度定义的可测集称为 Lebesgue 可测集, 全体记作 $\mathcal{L}$.
 
-> **定义 6.5.1 (康托尔集的递归构造)**
+> **定义 6.5.1 (Cantor 集的递归构造)**
 > 
-> 设 $C_{0}=\left[0,1\right]$. 对每个 $n\ge0$, 定义 $C_{n+1}=\frac{1}{3}C_{n}\cup\left(\frac{2}{3}+\frac{1}{3}C_{n}\right)$. 则康托尔集定义为 $C=\bigcap_{n=0}^{\infty}C_{n}$.
+> 设 $C_{0}=\left[0,1\right]$. 对每个 $n\ge0$, 定义 $C_{n+1}=\frac{1}{3}C_{n}\cup\left(\frac{2}{3}+\frac{1}{3}C_{n}\right)$. 则 Cantor 集定义为 $C=\bigcap_{n=0}^{\infty}C_{n}$.
 
-> **定理 6.5.2 (康托尔集的三进制刻画)**
+> **定理 6.5.2 (Cantor 集的三进制刻画)**
 > 
-> 点 $x\in\left[0,1\right]$ 属于康托尔集 $C$ 当且仅当它的三进制展开 $x=\sum_{k=1}^{\infty}\frac{a_{k}}{3^{k}}$ 中不含数字 $1$ (即 $a_{k}\in\left\{0,2\right\}$).
+> 点 $x\in\left[0,1\right]$ 属于 Cantor 集 $C$ 当且仅当它的三进制展开 $x=\sum_{k=1}^{\infty}\frac{a_{k}}{3^{k}}$ 中不含数字 $1$ (即 $a_{k}\in\left\{0,2\right\}$).
 
 > **定义 7.1.1 (可测映射)**
 > 
@@ -92,7 +92,7 @@ $$
 E_{k,m,n}:=\left\{x:\left|f_{m}\left(x\right)-f_{n}\left(x\right)\right|<\frac{1}{k}\right\}=\left(f_{m}-f_{n}\right)^{-1}\left(\left(-\frac{1}{k},\frac{1}{k}\right)\right)\in\mathcal{M}.
 $$
 
-由实数的完备性, $\lim_{n\to\infty}f_{n}\left(x\right)$ 存在当且仅当 $\left\{f_{n}\left(x\right)\right\}$ 是柯西列, 即对每个 $k\in\mathbb{N}$ 存在 $N$ 使对所有 $m,n\ge{}N$ 有 $\left|f_{m}\left(x\right)-f_{n}\left(x\right)\right|<\frac{1}{k}$. 故
+由实数的完备性, $\lim_{n\to\infty}f_{n}\left(x\right)$ 存在当且仅当 $\left\{f_{n}\left(x\right)\right\}$ 是 Cauchy 列, 即对每个 $k\in\mathbb{N}$ 存在 $N$ 使对所有 $m,n\ge{}N$ 有 $\left|f_{m}\left(x\right)-f_{n}\left(x\right)\right|<\frac{1}{k}$. 故
 
 $$
 \left\{x:\lim_{n\to\infty}f_{n}\left(x\right)\text{~存在}\right\}=\bigcap_{k=1}^{\infty}\bigcup_{N=1}^{\infty}\bigcap_{m,n\ge{}N}E_{k,m,n}.
@@ -108,7 +108,7 @@ $\blacksquare$
 
 ### 解答 5
 
-取 $X=\mathbb{R}$ 配勒贝格 $\sigma$-代数 $\mathcal{L}$. 设 $A\subset\mathbb{R}$ 是勒贝格不可测集 (存在勒贝格不可测集 (维塔利集)). 对每个 $a\in{}A$, 定义 $f_{a}:=\chi_{\left\{a\right\}}$ 为单点指示函数. 因单点集 $\left\{a\right\}$ 是闭集, 从而是博雷尔集, 故 $f_{a}$ 可测. 但不可数族 $\left\{f_{a}:a\in{}A\right\}$ 的上确界满足
+取 $X=\mathbb{R}$ 配 Lebesgue $\sigma$-代数 $\mathcal{L}$. 设 $A\subset\mathbb{R}$ 是 Lebesgue 不可测集 (存在 Lebesgue 不可测集 (Vitali 集)). 对每个 $a\in{}A$, 定义 $f_{a}:=\chi_{\left\{a\right\}}$ 为单点指示函数. 因单点集 $\left\{a\right\}$ 是闭集, 从而是 Borel 集, 故 $f_{a}$ 可测. 但不可数族 $\left\{f_{a}:a\in{}A\right\}$ 的上确界满足
 
 $$
 \sup_{a\in{}A}f_{a}\left(x\right)=\begin{cases}1,&x\in{}A,\\0,&x\notin{}A,\end{cases}
@@ -120,13 +120,13 @@ $\blacksquare$
 
 ## 6
 
-设 $f$ 是 $\mathbb{R}\times\mathbb{R}^{k}$ 上的函数, 使得对每个 $x\in\mathbb{R}$, $f\left(x,\cdot\right)$ 是博雷尔可测的, 且对每个 $y\in\mathbb{R}^{k}$, $f\left(\cdot,y\right)$ 是连续的. 对 $n\in\mathbb{N}$, 令 $a_{i}=i/n$, 定义: 当 $a_{i}\le{}x\le{}a_{i+1}$ 时,
+设 $f$ 是 $\mathbb{R}\times\mathbb{R}^{k}$ 上的函数, 使得对每个 $x\in\mathbb{R}$, $f\left(x,\cdot\right)$ 是 Borel 可测的, 且对每个 $y\in\mathbb{R}^{k}$, $f\left(\cdot,y\right)$ 是连续的. 对 $n\in\mathbb{N}$, 令 $a_{i}=i/n$, 定义: 当 $a_{i}\le{}x\le{}a_{i+1}$ 时,
 
 $$
 f_{n}\left(x,y\right)=\frac{f\left(a_{i+1},y\right)\left(x-a_{i}\right)-f\left(a_{i},y\right)\left(x-a_{i+1}\right)}{a_{i+1}-a_{i}}.
 $$
 
-证明 $f_{n}$ 在 $\mathbb{R}\times\mathbb{R}^{k}$ 上博雷尔可测且 $f_{n}\to{}f$ 点点收敛, 从而 $f$ 在 $\mathbb{R}\times\mathbb{R}^{k}$ 上博雷尔可测. 并由此归纳证明: $\mathbb{R}^{n}$ 上每个逐变量连续的函数都是博雷尔可测的.
+证明 $f_{n}$ 在 $\mathbb{R}\times\mathbb{R}^{k}$ 上 Borel 可测且 $f_{n}\to{}f$ 点点收敛, 从而 $f$ 在 $\mathbb{R}\times\mathbb{R}^{k}$ 上 Borel 可测. 并由此归纳证明: $\mathbb{R}^{n}$ 上每个逐变量连续的函数都是 Borel 可测的.
 
 ### 解答 6
 
@@ -142,13 +142,13 @@ $$
 f_{n}\left(x,y\right)=\sum_{i\in\mathbb{Z}}\left[\frac{x-a_{i}}{c_{i}}\chi_{\Delta_{i}}\left(x\right)f\left(a_{i+1},y\right)+\frac{a_{i+1}-x}{c_{i}}\chi_{\Delta_{i}}\left(x\right)f\left(a_{i},y\right)\right].
 $$
 
-先证 $f_{n}$ 可测. 对每个 $i$, 函数 $\left(x,y\right)\mapsto\frac{x-a_{i}}{c_{i}}\chi_{\Delta_{i}}\left(x\right)$ 与 $\left(x,y\right)\mapsto\frac{a_{i+1}-x}{c_{i}}\chi_{\Delta_{i}}\left(x\right)$ 只依赖于 $x$, 是连续函数与半开区间示性函数之积, 故为 $\mathbb{R}$ 上的博雷尔函数; 由题设, $f\left(a_{i},y\right)$ 与 $f\left(a_{i+1},y\right)$ 是 $\mathbb{R}^{k}$ 上的博雷尔函数. 由**定理 4.5.4 (博雷尔集的乘积)** 与**定义 4.5.2 (乘积 $\sigma$-代数)**, 乘积 $\sigma$-代数满足 $\mathcal{B}\left(\mathbb{R}\right)\otimes\mathcal{B}\left(\mathbb{R}^{k}\right)=\mathcal{B}\left(\mathbb{R}^{1+k}\right)$, 且由**命题 7.1.7 (乘积空间的可测性)**, 只依赖 $x$ 的博雷尔函数与只依赖 $y$ 的博雷尔函数之积, 作为 $\mathbb{R}\times\mathbb{R}^{k}$ 上的二元函数是可测的. 再由**定理 7.1.8 (实值可测函数的运算封闭性)** (1) (有限线性组合), $f_{n}$ 是 $\mathbb{R}\times\mathbb{R}^{k}$ 上的博雷尔函数.
+先证 $f_{n}$ 可测. 对每个 $i$, 函数 $\left(x,y\right)\mapsto\frac{x-a_{i}}{c_{i}}\chi_{\Delta_{i}}\left(x\right)$ 与 $\left(x,y\right)\mapsto\frac{a_{i+1}-x}{c_{i}}\chi_{\Delta_{i}}\left(x\right)$ 只依赖于 $x$, 是连续函数与半开区间示性函数之积, 故为 $\mathbb{R}$ 上的 Borel 函数; 由题设, $f\left(a_{i},y\right)$ 与 $f\left(a_{i+1},y\right)$ 是 $\mathbb{R}^{k}$ 上的 Borel 函数. 由**定理 4.5.4 (Borel 集的乘积)** 与**定义 4.5.2 (乘积 $\sigma$-代数)**, 乘积 $\sigma$-代数满足 $\mathcal{B}\left(\mathbb{R}\right)\otimes\mathcal{B}\left(\mathbb{R}^{k}\right)=\mathcal{B}\left(\mathbb{R}^{1+k}\right)$, 且由**命题 7.1.7 (乘积空间的可测性)**, 只依赖 $x$ 的 Borel 函数与只依赖 $y$ 的 Borel 函数之积, 作为 $\mathbb{R}\times\mathbb{R}^{k}$ 上的二元函数是可测的. 再由**定理 7.1.8 (实值可测函数的运算封闭性)** (1) (有限线性组合), $f_{n}$ 是 $\mathbb{R}\times\mathbb{R}^{k}$ 上的 Borel 函数.
 
 再证 $f_{n}\to{}f$ 点点收敛. 固定 $\left(x,y\right)\in\mathbb{R}\times\mathbb{R}^{k}$. 因 $f\left(\cdot,y\right)$ 连续, 当 $n\to\infty$ 时网格 $a_{i}=i/n$ 加密, 使 $a_{i}\to{}x$, $a_{i+1}\to{}x$, 故 $f\left(a_{i},y\right)\to{}f\left(x,y\right)$, $f\left(a_{i+1},y\right)\to{}f\left(x,y\right)$; 而插值系数 $\frac{x-a_{i}}{c_{i}}$, $\frac{a_{i+1}-x}{c_{i}}\in\left[0,1\right]$ 有界. 故 $f_{n}\left(x,y\right)\to{}f\left(x,y\right)$.
 
-由**定理 7.1.8 (实值可测函数的运算封闭性)** (4) (点点收敛极限可测), $f=\lim_{n}f_{n}$ 在 $\mathbb{R}\times\mathbb{R}^{k}$ 上博雷尔可测.
+由**定理 7.1.8 (实值可测函数的运算封闭性)** (4) (点点收敛极限可测), $f=\lim_{n}f_{n}$ 在 $\mathbb{R}\times\mathbb{R}^{k}$ 上 Borel 可测.
 
-最后归纳证明: $\mathbb{R}^{n}$ 上逐变量连续的函数博雷尔可测. $n=1$ 时连续函数把开集拉回为开集, 故由**定义 4.3.2 (博雷尔 $\sigma$-代数)** 与**定义 7.1.1 (可测映射)** 可测 (亦为**定理 7.1.9 (可测函数与连续函数的复合)**). 设 $n-1$ 情形成立. 对 $\mathbb{R}^{n}=\mathbb{R}\times\mathbb{R}^{n-1}$ 上逐变量连续的函数 $f$, 对每个 $x$, $f\left(x,\cdot\right)$ 是 $\mathbb{R}^{n-1}$ 上的逐变量连续函数, 由归纳假设博雷尔可测; 对每个 $y$, $f\left(\cdot,y\right)$ 连续. 由上面已证的结论, $f$ 在 $\mathbb{R}\times\mathbb{R}^{n-1}$ 上博雷尔可测, 即 $f$ 在 $\mathbb{R}^{n}$ 上博雷尔可测.
+最后归纳证明: $\mathbb{R}^{n}$ 上逐变量连续的函数 Borel 可测. $n=1$ 时连续函数把开集拉回为开集, 故由**定义 4.3.2 (Borel $\sigma$-代数)** 与**定义 7.1.1 (可测映射)** 可测 (亦为**定理 7.1.9 (可测函数与连续函数的复合)**). 设 $n-1$ 情形成立. 对 $\mathbb{R}^{n}=\mathbb{R}\times\mathbb{R}^{n-1}$ 上逐变量连续的函数 $f$, 对每个 $x$, $f\left(x,\cdot\right)$ 是 $\mathbb{R}^{n-1}$ 上的逐变量连续函数, 由归纳假设 Borel 可测; 对每个 $y$, $f\left(\cdot,y\right)$ 连续. 由上面已证的结论, $f$ 在 $\mathbb{R}\times\mathbb{R}^{n-1}$ 上 Borel 可测, 即 $f$ 在 $\mathbb{R}^{n}$ 上 Borel 可测.
 
 $\blacksquare$
 

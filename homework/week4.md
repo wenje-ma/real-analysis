@@ -4,17 +4,17 @@
 > 
 > 设 $X$ 非空, $\mathcal{F}\subset\mathcal{P}\left(X\right)$. 称 $\mathcal{F}$ 为 $X$ 上的一个 $\sigma$-代数, 若满足: (1) $X\in\mathcal{F}$; (2) 对补运算封闭: $A\in\mathcal{F}\Rightarrow{}A^{c}\in\mathcal{F}$; (3) 对可数并封闭: $\left\{A_{n}\right\}_{n=1}^{\infty}\subset\mathcal{F}\Rightarrow\bigcup_{n=1}^{\infty}A_{n}\in\mathcal{F}$.
 
-> **定义 4.3.2 (博雷尔 $\sigma$-代数)**
+> **定义 4.3.2 (Borel $\sigma$-代数)**
 > 
-> 设 $\left(X,\tau\right)$ 是拓扑空间, 由所有开集生成的 $\sigma$-代数称为博雷尔 $\sigma$-代数, 记作 $\mathcal{B}\left(X\right)$, 其中元素称为博雷尔集.
+> 设 $\left(X,\tau\right)$ 是拓扑空间, 由所有开集生成的 $\sigma$-代数称为 Borel $\sigma$-代数, 记作 $\mathcal{B}\left(X\right)$, 其中元素称为 Borel 集.
 
 > **定义 4.5.2 (乘积 $\sigma$-代数)**
 > 
 > 乘积 $\sigma$-代数 $\mathcal{F}\otimes\mathcal{G}$ 是包含所有可测矩形的最小 $\sigma$-代数: $\mathcal{F}\otimes\mathcal{G}:=\sigma\left(\left\{A\times{}B:A\in\mathcal{F},B\in\mathcal{G}\right\}\right)$.
 
-> **定理 4.5.4 (博雷尔集的乘积)**
+> **定理 4.5.4 (Borel 集的乘积)**
 > 
-> 对欧氏空间中的博雷尔 $\sigma$-代数, 有
+> 对 Euclid 空间中的 Borel $\sigma$-代数, 有
 
 > **定义 5.1.2 (测度)**
 > 
@@ -32,7 +32,7 @@
 > 
 > 设 $\mathcal{E}\subset\mathcal{P}\left(X\right)$ 是一个覆盖类, $\mu_{0}:\mathcal{E}\to\left[0,+\infty\right]$ 是一个准测度. 对任意 $A\subset{}X$, 定义
 
-> **定义 6.3.1 (卡拉西奥多里条件)**
+> **定义 6.3.1 (Carathéodory 条件)**
 > 
 > 设 $\mu^{*}$ 是 $X$ 上的外测度. 子集 $A\subset{}X$ 称为 $\mu^{*}$-可测的, 若对任意 $T\subset{}X$ 有
 
@@ -44,21 +44,21 @@
 > 
 > 设 $F:\mathbb{R}\to\mathbb{R}$ 为增的右连续函数. 对于不交区间 $\left(a_{i},b_{i}\right]$, $i=1,\dots,n$, 定义 $\mu_{0}\left(\bigcup_{i=1}^{n}\left(a_{i},b_{i}\right]\right):=\sum_{i=1}^{n}\left[F\left(b_{i}\right)-F\left(a_{i}\right)\right]$, 并令 $\mu_{0}\left(\emptyset\right)=0$. 则 $\mu_{0}$ 为 $\mathcal{E}$ 上的准测度.
 
-> **定理 6.4.5 (勒贝格-斯蒂尔杰斯测度的正则性)**
+> **定理 6.4.5 (Lebesgue-Stieltjes 测度的正则性)**
 > 
-> 设 $\mu_{F}$ 是由增右连续函数 $F$ 生成的勒贝格-斯蒂尔杰斯测度, $\mathcal{M}^{*}$ 是 $\mu_{F}$-可测集的 $\sigma$-代数. 若 $E\in\mathcal{M}^{*}$, 则
+> 设 $\mu_{F}$ 是由增右连续函数 $F$ 生成的 Lebesgue-Stieltjes 测度, $\mathcal{M}^{*}$ 是 $\mu_{F}$-可测集的 $\sigma$-代数. 若 $E\in\mathcal{M}^{*}$, 则
 
-> **定义 6.4.6 (勒贝格测度)**
+> **定义 6.4.6 (Lebesgue 测度)**
 > 
-> 由 $F\left(x\right)=x$ 生成的测度称为勒贝格测度, 记作 $m$; 相应外测度定义的可测集称为勒贝格可测集, 全体记作 $\mathcal{L}$.
+> 由 $F\left(x\right)=x$ 生成的测度称为 Lebesgue 测度, 记作 $m$; 相应外测度定义的可测集称为 Lebesgue 可测集, 全体记作 $\mathcal{L}$.
 
-> **定义 6.5.1 (康托尔集的递归构造)**
+> **定义 6.5.1 (Cantor 集的递归构造)**
 > 
-> 设 $C_{0}=\left[0,1\right]$. 对每个 $n\ge0$, 定义 $C_{n+1}=\frac{1}{3}C_{n}\cup\left(\frac{2}{3}+\frac{1}{3}C_{n}\right)$. 则康托尔集定义为 $C=\bigcap_{n=0}^{\infty}C_{n}$.
+> 设 $C_{0}=\left[0,1\right]$. 对每个 $n\ge0$, 定义 $C_{n+1}=\frac{1}{3}C_{n}\cup\left(\frac{2}{3}+\frac{1}{3}C_{n}\right)$. 则 Cantor 集定义为 $C=\bigcap_{n=0}^{\infty}C_{n}$.
 
-> **定理 6.5.2 (康托尔集的三进制刻画)**
+> **定理 6.5.2 (Cantor 集的三进制刻画)**
 > 
-> 点 $x\in\left[0,1\right]$ 属于康托尔集 $C$ 当且仅当它的三进制展开 $x=\sum_{k=1}^{\infty}\frac{a_{k}}{3^{k}}$ 中不含数字 $1$ (即 $a_{k}\in\left\{0,2\right\}$).
+> 点 $x\in\left[0,1\right]$ 属于 Cantor 集 $C$ 当且仅当它的三进制展开 $x=\sum_{k=1}^{\infty}\frac{a_{k}}{3^{k}}$ 中不含数字 $1$ (即 $a_{k}\in\left\{0,2\right\}$).
 
 > **定义 7.1.1 (可测映射)**
 > 
@@ -96,7 +96,7 @@ $$
 \emptyset^{c}=\mathbb{R}=\left(-\infty,\infty\right),\quad\left(a,\infty\right)^{c}=\left(-\infty,a\right],\quad\left(a,b\right]^{c}=\left(-\infty,a\right]\cup\left(b,\infty\right),
 $$
 
-其中 $\left(-\infty,a\right]$, $\left(b,\infty\right)$ 均为 h 区间, 且两两不交. 故每个 h 区间的补仍属于 $\mathcal{E}$. 对 $\mathcal{E}$ 中元素 $A=\bigcup_{i=1}^{n}I_{i}$ ($I_{i}$ 为不交 h 区间), 由德摩根律
+其中 $\left(-\infty,a\right]$, $\left(b,\infty\right)$ 均为 h 区间, 且两两不交. 故每个 h 区间的补仍属于 $\mathcal{E}$. 对 $\mathcal{E}$ 中元素 $A=\bigcup_{i=1}^{n}I_{i}$ ($I_{i}$ 为不交 h 区间), 由 De Morgan 律
 
 $$
 A^{c}=\left(\bigcup_{i=1}^{n}I_{i}\right)^{c}=\bigcap_{i=1}^{n}I_{i}^{c}\in\mathcal{E},
@@ -104,7 +104,7 @@ $$
 
 因每个 $I_{i}^{c}\in\mathcal{E}$ 且 $\mathcal{E}$ 对有限交封闭.
 
-最后, $X\in\mathcal{E}$: 因 $\mathbb{R}=\left(-\infty,\infty\right)$ 是 $\left(a,\infty\right)$ 型 h 区间 ($a=-\infty$), 故 $\mathbb{R}\in\mathcal{E}$. 且对 $A,B\in\mathcal{E}$, 由德摩根律 $A\cup{}B=\left(A^{c}\cap{}B^{c}\right)^{c}\in\mathcal{E}$. 故 $\mathcal{E}$ 对有限并封闭.
+最后, $X\in\mathcal{E}$: 因 $\mathbb{R}=\left(-\infty,\infty\right)$ 是 $\left(a,\infty\right)$ 型 h 区间 ($a=-\infty$), 故 $\mathbb{R}\in\mathcal{E}$. 且对 $A,B\in\mathcal{E}$, 由 De Morgan 律 $A\cup{}B=\left(A^{c}\cap{}B^{c}\right)^{c}\in\mathcal{E}$. 故 $\mathcal{E}$ 对有限并封闭.
 
 综上, $\mathcal{E}$ 是代数.
 
@@ -112,7 +112,7 @@ $\blacksquare$
 
 ## 1
 
-由 $F\left(x\right)=x$ 构造的勒贝格测度 $m$ (**定义 6.4.6 (勒贝格测度)**) 满足:
+由 $F\left(x\right)=x$ 构造的 Lebesgue 测度 $m$ (**定义 6.4.6 (Lebesgue 测度)**) 满足:
 
 (1) $m$ 是平移不变的: $m\left(E+x\right)=m\left(E\right)$ 对所有可测集 $E$ 和 $x\in\mathbb{R}$ 成立;
 
@@ -126,7 +126,7 @@ $$
 m^{*}\left(A\right)=\inf\left\{\sum_{n}\left(b_{n}-a_{n}\right):A\subset\bigcup_{n}\left(a_{n},b_{n}\right]\right\},
 $$
 
-且勒贝格测度 $m=m^{*}|_{\mathcal{L}}$ (**定义 6.4.6 (勒贝格测度)**).
+且 Lebesgue 测度 $m=m^{*}|_{\mathcal{L}}$ (**定义 6.4.6 (Lebesgue 测度)**).
 
 (1) 先证外测度平移不变. 对 $A\subset\mathbb{R}$ 与 $x\in\mathbb{R}$, 平移 $\tau_{x}:t\mapsto{}t+x$ 把 h 区间映为 h 区间并保持长度: $\mu_{0}\left(I+x\right)=\mu_{0}\left(I\right)$. 故 $\left\{I_{n}\right\}$ 覆盖 $A$ 当且仅当 $\left\{I_{n}+x\right\}$ 覆盖 $A+x$, 且
 
@@ -136,7 +136,7 @@ $$
 
 由 $m^{*}$ 的定义 (下确界覆盖), 得 $m^{*}\left(A+x\right)=m^{*}\left(A\right)$.
 
-再证可测性在平移下保持. 若 $E\in\mathcal{L}$ (即 $E$ 是 $m^{*}$-可测的, **定义 6.3.1 (卡拉西奥多里条件)**), 则对任意 $T\subset\mathbb{R}$,
+再证可测性在平移下保持. 若 $E\in\mathcal{L}$ (即 $E$ 是 $m^{*}$-可测的, **定义 6.3.1 (Carathéodory 条件)**), 则对任意 $T\subset\mathbb{R}$,
 
 $$
 m^{*}\left(T\right)=m^{*}\left(T-x\right)=m^{*}\left(\left(T-x\right)\cap{}E\right)+m^{*}\left(\left(T-x\right)\cap{}E^{c}\right)=m^{*}\left(T\cap\left(E+x\right)\right)+m^{*}\left(T\cap\left(E+x\right)^{c}\right),
@@ -150,17 +150,17 @@ $$
 
 (1) 得证.
 
-(2) 对 $r\ne0$, 伸缩 $\delta_{r}:t\mapsto{}rt$ 把 h 区间 $\left(a,b\right]$ 映为 $\left(ra,rb\right]$ ($r>0$) 或 $\left(rb,ra\right]$ ($r<0$), 仍是 h 区间, 且长度变为 $\left|r\right|\left(b-a\right)$, 即 $\mu_{0}\left(rI\right)=\left|r\right|\mu_{0}\left(I\right)$. 与 (1) 同理得 $m^{*}\left(rA\right)=\left|r\right|m^{*}\left(A\right)$, 且 $E$ 可测推出 $rE$ 可测 (用**定义 6.3.1 (卡拉西奥多里条件)** 与伸缩). 故 $m\left(rE\right)=\left|r\right|m\left(E\right)$. 当 $r=0$ 时, $0\cdot{}E$ 为空集或 $\left\{0\right\}$, 测度均为 $0=\left|0\right|m\left(E\right)$. (2) 得证.
+(2) 对 $r\ne0$, 伸缩 $\delta_{r}:t\mapsto{}rt$ 把 h 区间 $\left(a,b\right]$ 映为 $\left(ra,rb\right]$ ($r>0$) 或 $\left(rb,ra\right]$ ($r<0$), 仍是 h 区间, 且长度变为 $\left|r\right|\left(b-a\right)$, 即 $\mu_{0}\left(rI\right)=\left|r\right|\mu_{0}\left(I\right)$. 与 (1) 同理得 $m^{*}\left(rA\right)=\left|r\right|m^{*}\left(A\right)$, 且 $E$ 可测推出 $rE$ 可测 (用**定义 6.3.1 (Carathéodory 条件)** 与伸缩). 故 $m\left(rE\right)=\left|r\right|m\left(E\right)$. 当 $r=0$ 时, $0\cdot{}E$ 为空集或 $\left\{0\right\}$, 测度均为 $0=\left|0\right|m\left(E\right)$. (2) 得证.
 
 $\blacksquare$
 
 ## 2
 
-设康托尔集 $C=\bigcap_{n=0}^{\infty}C_{n}$ (**定义 6.5.1 (康托尔集的递归构造)**). 证明 $C$ 具有以下性质:
+设 Cantor 集 $C=\bigcap_{n=0}^{\infty}C_{n}$ (**定义 6.5.1 (Cantor 集的递归构造)**). 证明 $C$ 具有以下性质:
 
 1. 紧致性: $C$ 是有界闭集;
 
-2. 完备性: $C$ 是完备度量空间 (任何柯西序列收敛);
+2. 完备性: $C$ 是完备度量空间 (任何 Cauchy 序列收敛);
 
 3. 完全不连通: $C$ 的连通子集只有单点集;
 
@@ -170,17 +170,17 @@ $\blacksquare$
 
 ### 解答 2
 
-由**定理 6.5.2 (康托尔集的三进制刻画)**, $x\in{}C$ 当且仅当 $x$ 的三进制展开 $x=\sum_{k=1}^{\infty}\frac{a_{k}}{3^{k}}$ 满足 $a_{k}\in\left\{0,2\right\}$.
+由**定理 6.5.2 (Cantor 集的三进制刻画)**, $x\in{}C$ 当且仅当 $x$ 的三进制展开 $x=\sum_{k=1}^{\infty}\frac{a_{k}}{3^{k}}$ 满足 $a_{k}\in\left\{0,2\right\}$.
 
-1. 紧致性. 由**定义 6.5.1 (康托尔集的递归构造)**, 每个 $C_{n}$ 是从 $\left[0,1\right]$ 去掉有限个开区间 (第 $n$ 步挖去的开区间) 所得, 故 $C_{n}$ 是有限个闭区间之并, 从而是闭集. $C=\bigcap_{n=0}^{\infty}C_{n}$ 是闭集的交, 故 $C$ 是闭集, 且 $C\subset\left[0,1\right]$ 有界. 由海涅-博雷尔定理, $\mathbb{R}$ 中有界闭集紧致, 故 $C$ 紧致.
-
-$\blacksquare$
-
-2. 完备性. $\mathbb{R}$ 是完备度量空间, $C$ 是 $\mathbb{R}$ 的闭子集. 若 $\left\{x_{n}\right\}\subset{}C$ 是柯西列, 则它在 $\mathbb{R}$ 中收敛于某 $x$; 因 $C$ 闭, $x\in{}C$. 故 $C$ 中任何柯西列收敛, $C$ 完备.
+1. 紧致性. 由**定义 6.5.1 (Cantor 集的递归构造)**, 每个 $C_{n}$ 是从 $\left[0,1\right]$ 去掉有限个开区间 (第 $n$ 步挖去的开区间) 所得, 故 $C_{n}$ 是有限个闭区间之并, 从而是闭集. $C=\bigcap_{n=0}^{\infty}C_{n}$ 是闭集的交, 故 $C$ 是闭集, 且 $C\subset\left[0,1\right]$ 有界. 由 Heine-Borel 定理, $\mathbb{R}$ 中有界闭集紧致, 故 $C$ 紧致.
 
 $\blacksquare$
 
-3. 完全不连通. 设 $K\subset{}C$ 连通且含有 $x<{}y$ 两点. 由**定理 6.5.2 (康托尔集的三进制刻画)**, $x,y$ 的三进制展开不含数字 $1$. 因 $x\ne{}y$, 存在最小的 $n$ 使 $x,y$ 的三进制第 $n$ 位不同, 不妨设 $x$ 的第 $n$ 位为 $0$, $y$ 的第 $n$ 位为 $2$ (前 $n-1$ 位相同). 则第 $n$ 步挖去的开区间中有一个 $J=\left(\alpha,\beta\right)$ 位于 $x$ 与 $y$ 之间 (即 $x<\alpha<\beta<{}y$), 且 $J\cap{}C=\emptyset$. 于是
+2. 完备性. $\mathbb{R}$ 是完备度量空间, $C$ 是 $\mathbb{R}$ 的闭子集. 若 $\left\{x_{n}\right\}\subset{}C$ 是 Cauchy 列, 则它在 $\mathbb{R}$ 中收敛于某 $x$; 因 $C$ 闭, $x\in{}C$. 故 $C$ 中任何 Cauchy 列收敛, $C$ 完备.
+
+$\blacksquare$
+
+3. 完全不连通. 设 $K\subset{}C$ 连通且含有 $x<{}y$ 两点. 由**定理 6.5.2 (Cantor 集的三进制刻画)**, $x,y$ 的三进制展开不含数字 $1$. 因 $x\ne{}y$, 存在最小的 $n$ 使 $x,y$ 的三进制第 $n$ 位不同, 不妨设 $x$ 的第 $n$ 位为 $0$, $y$ 的第 $n$ 位为 $2$ (前 $n-1$ 位相同). 则第 $n$ 步挖去的开区间中有一个 $J=\left(\alpha,\beta\right)$ 位于 $x$ 与 $y$ 之间 (即 $x<\alpha<\beta<{}y$), 且 $J\cap{}C=\emptyset$. 于是
 
 $$
 K=\left(K\cap\left(-\infty,\alpha\right]\right)\cup\left(K\cap\left[\beta,\infty\right)\right),
@@ -194,7 +194,7 @@ $\blacksquare$
 
 $\blacksquare$
 
-5. 完美集. 闭集已由 (1) 证得. 证 $C$ 无孤立点: 设 $x\in{}C$, 对任意 $\varepsilon>0$, 由**定理 6.5.2 (康托尔集的三进制刻画)** 写 $x=\sum_{k=1}^{\infty}\frac{a_{k}}{3^{k}}$, $a_{k}\in\left\{0,2\right\}$. 取 $n$ 使 $\frac{2}{3^{n+1}}<\varepsilon$, 令 $x_{n}$ 为三进制展开中把 $x$ 的第 $n+1$ 位 $a_{n+1}$ 换成 $2-a_{n+1}$, 其余位不变所得的点. 则 $x_{n}\in{}C$ (三进制不含 $1$), $x_{n}\ne{}x$, 且
+5. 完美集. 闭集已由 (1) 证得. 证 $C$ 无孤立点: 设 $x\in{}C$, 对任意 $\varepsilon>0$, 由**定理 6.5.2 (Cantor 集的三进制刻画)** 写 $x=\sum_{k=1}^{\infty}\frac{a_{k}}{3^{k}}$, $a_{k}\in\left\{0,2\right\}$. 取 $n$ 使 $\frac{2}{3^{n+1}}<\varepsilon$, 令 $x_{n}$ 为三进制展开中把 $x$ 的第 $n+1$ 位 $a_{n+1}$ 换成 $2-a_{n+1}$, 其余位不变所得的点. 则 $x_{n}\in{}C$ (三进制不含 $1$), $x_{n}\ne{}x$, 且
 
 $$
 \left|x_{n}-x\right|=\left|\frac{2-a_{n+1}}{3^{n+1}}-\frac{a_{n+1}}{3^{n+1}}\right|=\frac{2}{3^{n+1}}<\varepsilon.
@@ -210,7 +210,7 @@ $\blacksquare$
 
 30. 设 $E\in\mathcal{L}$ 且 $m\left(E\right)>0$. 证明对任意 $\alpha<1$, 存在开区间 $I$ 使 $m\left(E\cap{}I\right)>\alpha{}m\left(I\right)$.
 
-33. 证明存在博雷尔集 $A\subset\left[0,1\right]$ 使对 $\left[0,1\right]$ 的每个子区间 $I$, 都有 $0<{}m\left(A\cap{}I\right)<{}m\left(I\right)$. (提示: $\left[0,1\right]$ 的每个子区间都含正测度的康托尔型集.)
+33. 证明存在 Borel 集 $A\subset\left[0,1\right]$ 使对 $\left[0,1\right]$ 的每个子区间 $I$, 都有 $0<{}m\left(A\cap{}I\right)<{}m\left(I\right)$. (提示: $\left[0,1\right]$ 的每个子区间都含正测度的 Cantor 型集.)
 
 ### 解答 3
 
@@ -220,7 +220,7 @@ $$
 m\left(E\cap{}U\right)=\sum_{k}m\left(E\cap{}I_{k}\right)\le\alpha\sum_{k}m\left(I_{k}\right)=\alpha{}m\left(U\right).
 $$
 
-由勒贝格-斯蒂尔杰斯测度的外正则性 (**定理 6.4.5 (勒贝格-斯蒂尔杰斯测度的正则性)**), $m\left(E\right)=\inf\left\{m\left(U\right):E\subset{}U\text{~开}\right\}$. 取一列开集 $U_{n}\supset{}E$ 使 $m\left(U_{n}\right)\to{}m\left(E\right)$. 因 $E\subset{}U_{n}$, $E=E\cap{}U_{n}$, 故
+由 Lebesgue-Stieltjes 测度的外正则性 (**定理 6.4.5 (Lebesgue-Stieltjes 测度的正则性)**), $m\left(E\right)=\inf\left\{m\left(U\right):E\subset{}U\text{~开}\right\}$. 取一列开集 $U_{n}\supset{}E$ 使 $m\left(U_{n}\right)\to{}m\left(E\right)$. 因 $E\subset{}U_{n}$, $E=E\cap{}U_{n}$, 故
 
 $$
 m\left(E\right)=m\left(E\cap{}U_{n}\right)\le\alpha{}m\left(U_{n}\right)\to\alpha{}m\left(E\right).
@@ -230,7 +230,7 @@ $$
 
 $\blacksquare$
 
-33. 用正测度的广义康托尔集 (广义康托尔集). 设 $\left\{I_{n}\right\}$ 是 $\left[0,1\right]$ 中所有以有理数为端点的开区间的枚举. 归纳地选取两两不交的闭区间 $J_{n}\subset{}I_{n}$ (取 $J_{n}$ 避开之前所有 $J_{k}$), 使每个子区间 $I$ 都含某个 $J_{n}$ (因 $\left\{I_{n}\right\}$ 枚举有理区间, 每个子区间含某个 $I_{n}$, 而 $J_{n}\subset{}I_{n}$). 固定 $c\in\left(0,1\right)$. 在每个 $J_{n}$ 内取广义康托尔集 $C_{n}\subset{}J_{n}$, 使 $m\left(C_{n}\right)=c\,m\left(J_{n}\right)$ (由广义康托尔集测度可为任意 $\beta\in\left(0,1\right)$). 因 $J_{n}$ 两两不交, $C_{n}$ 两两不交. 令 $A=\bigcup_{n=1}^{\infty}C_{n}$, 则 $A$ 是可数个闭集之并, 从而是博雷尔集, 且 $A\subset\left[0,1\right]$.
+33. 用正测度的广义 Cantor 集 (广义 Cantor 集). 设 $\left\{I_{n}\right\}$ 是 $\left[0,1\right]$ 中所有以有理数为端点的开区间的枚举. 归纳地选取两两不交的闭区间 $J_{n}\subset{}I_{n}$ (取 $J_{n}$ 避开之前所有 $J_{k}$), 使每个子区间 $I$ 都含某个 $J_{n}$ (因 $\left\{I_{n}\right\}$ 枚举有理区间, 每个子区间含某个 $I_{n}$, 而 $J_{n}\subset{}I_{n}$). 固定 $c\in\left(0,1\right)$. 在每个 $J_{n}$ 内取广义 Cantor 集 $C_{n}\subset{}J_{n}$, 使 $m\left(C_{n}\right)=c\,m\left(J_{n}\right)$ (由广义 Cantor 集测度可为任意 $\beta\in\left(0,1\right)$). 因 $J_{n}$ 两两不交, $C_{n}$ 两两不交. 令 $A=\bigcup_{n=1}^{\infty}C_{n}$, 则 $A$ 是可数个闭集之并, 从而是 Borel 集, 且 $A\subset\left[0,1\right]$.
 
 先证下界. 对任意子区间 $I\subset\left[0,1\right]$, 存在 $n$ 使 $J_{n}\subset{}I_{n}\subset{}I$, 故
 

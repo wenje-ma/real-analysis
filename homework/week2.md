@@ -1,6 +1,6 @@
 # week2
 
-> **定理 1.2.9 (德摩根定律)**
+> **定理 1.2.9 (De Morgan 定律)**
 > 
 > $\left(A\cup{}B\right)^{c}=A^{c}\cap{}B^{c}$, $\left(A\cap{}B\right)^{c}=A^{c}\cup{}B^{c}$.
 
@@ -32,13 +32,13 @@
 > 
 > 包含 $\mathcal{E}\subset\mathcal{P}\left(X\right)$ 的最小 $\sigma$-代数称为由 $\mathcal{E}$ 生成的 $\sigma$-代数, 记作 $\sigma\left(\mathcal{E}\right)$: $\sigma\left(\mathcal{E}\right)=\bigcap\left\{\mathcal{F}\subset\mathcal{P}\left(X\right):\mathcal{F}\text{~是~$\sigma$-代数且~}\mathcal{E}\subset\mathcal{F}\right\}$.
 
-> **定义 4.3.2 (博雷尔 $\sigma$-代数)**
+> **定义 4.3.2 (Borel $\sigma$-代数)**
 > 
-> 设 $\left(X,\tau\right)$ 是拓扑空间, 由所有开集生成的 $\sigma$-代数称为博雷尔 $\sigma$-代数, 记作 $\mathcal{B}\left(X\right)$, 其中元素称为博雷尔集.
+> 设 $\left(X,\tau\right)$ 是拓扑空间, 由所有开集生成的 $\sigma$-代数称为 Borel $\sigma$-代数, 记作 $\mathcal{B}\left(X\right)$, 其中元素称为 Borel 集.
 
-> **例 4.3.3 (实数上的博雷尔代数)**
+> **例 4.3.3 (实数上的 Borel 代数)**
 > 
-> 在 $\mathbb{R}$ 上, 以下集合族生成相同的博雷尔 $\sigma$-代数 $\mathcal{B}\left(\mathbb{R}\right)$: 所有开集 $\tau$, 所有闭集 $\mathcal{F}$, 所有开区间 $\left\{\left(a,b\right)\right\}$, 所有闭区间 $\left\{\left[a,b\right]\right\}$, 所有左开右闭区间 $\left\{\left(a,b\right]\right\}$, 即 $\mathcal{B}\left(\mathbb{R}\right)=\sigma\left(\tau\right)=\sigma\left(\mathcal{F}\right)=\sigma\left(\left\{\left(a,b\right)\right\}\right)=\sigma\left(\left\{\left[a,b\right]\right\}\right)=\sigma\left(\left\{\left(a,b\right]\right\}\right)$.
+> 在 $\mathbb{R}$ 上, 以下集合族生成相同的 Borel $\sigma$-代数 $\mathcal{B}\left(\mathbb{R}\right)$: 所有开集 $\tau$, 所有闭集 $\mathcal{F}$, 所有开区间 $\left\{\left(a,b\right)\right\}$, 所有闭区间 $\left\{\left[a,b\right]\right\}$, 所有左开右闭区间 $\left\{\left(a,b\right]\right\}$, 即 $\mathcal{B}\left(\mathbb{R}\right)=\sigma\left(\tau\right)=\sigma\left(\mathcal{F}\right)=\sigma\left(\left\{\left(a,b\right)\right\}\right)=\sigma\left(\left\{\left[a,b\right]\right\}\right)=\sigma\left(\left\{\left(a,b\right]\right\}\right)$.
 
 > **定义 4.5.1 (可测矩形与乘积 $\sigma$-代数)**
 > 
@@ -48,9 +48,9 @@
 > 
 > 若 $E\in\mathcal{F}\otimes\mathcal{G}$, 则对任意 $x\in{}X$, $y\in{}Y$, 其截面都可测: $E_{x}=\left\{y\in{}Y:\left(x,y\right)\in{}E\right\}\in\mathcal{G},\quad{}E^{y}=\left\{x\in{}X:\left(x,y\right)\in{}E\right\}\in\mathcal{F}$.
 
-> **定理 4.5.4 (博雷尔集的乘积)**
+> **定理 4.5.4 (Borel 集的乘积)**
 > 
-> 对欧氏空间中的博雷尔 $\sigma$-代数, 有 $\mathcal{B}\left(\mathbb{R}^{m}\right)\otimes\mathcal{B}\left(\mathbb{R}^{n}\right)=\mathcal{B}\left(\mathbb{R}^{m+n}\right)$. ## 1 设 $\mathcal{A}\subset\mathcal{P}\left(X\right)$, 证明**命题 4.1.2 (代数的等价定义)**: $\mathcal{A}$ 是代数, 当且仅当 $\mathcal{A}$ 满足 (a) $X\in\mathcal{A}$; (b) 对补运算封闭: $A\in\mathcal{A}\Rightarrow{}A^{c}\in\mathcal{A}$; (c) 对有限并封闭: $A,B\in\mathcal{A}\Rightarrow{}A\cup{}B\in\mathcal{A}$. 依据**定义 4.1.1 (集合代数)** 与**命题 4.1.2 (代数的等价定义)**, 分两个方向证明. ($\Rightarrow$) 设 $\mathcal{A}$ 是代数, 则 $X\in\mathcal{A}$ (a) 成立, 有限并封闭 (c) 成立. 对补封闭 (b): 对任意 $A\in\mathcal{A}$, 由 $X,A\in\mathcal{A}$ 及差运算封闭, 得 $$A^{c}=X\setminus{}A\in\mathcal{A}.$$ 故 (a)(b)(c) 均成立. ($\Leftarrow$) 设 (a)(b)(c) 成立. $X\in\mathcal{A}$ 即**定义 4.1.1 (集合代数)** (1); 有限并封闭即 (3). 只需验证差运算封闭 (2): 对任意 $A,B\in\mathcal{A}$, 由 (b) 得 $B^{c}\in\mathcal{A}$, 由 (c) 得 $A^{c}\cup{}B\in\mathcal{A}$, 再由 (b) 得 $$A\setminus{}B=A\cap{}B^{c}=\left(A^{c}\cup{}B\right)^{c}\in\mathcal{A},$$ 其中第二式用到**定理 1.2.9 (德摩根定律)**. 故 $\mathcal{A}$ 是代数. 两方向结合, 命题得证. $\blacksquare$
+> 对 Euclid 空间中的 Borel $\sigma$-代数, 有 $\mathcal{B}\left(\mathbb{R}^{m}\right)\otimes\mathcal{B}\left(\mathbb{R}^{n}\right)=\mathcal{B}\left(\mathbb{R}^{m+n}\right)$. ## 1 设 $\mathcal{A}\subset\mathcal{P}\left(X\right)$, 证明**命题 4.1.2 (代数的等价定义)**: $\mathcal{A}$ 是代数, 当且仅当 $\mathcal{A}$ 满足 (a) $X\in\mathcal{A}$; (b) 对补运算封闭: $A\in\mathcal{A}\Rightarrow{}A^{c}\in\mathcal{A}$; (c) 对有限并封闭: $A,B\in\mathcal{A}\Rightarrow{}A\cup{}B\in\mathcal{A}$. 依据**定义 4.1.1 (集合代数)** 与**命题 4.1.2 (代数的等价定义)**, 分两个方向证明. ($\Rightarrow$) 设 $\mathcal{A}$ 是代数, 则 $X\in\mathcal{A}$ (a) 成立, 有限并封闭 (c) 成立. 对补封闭 (b): 对任意 $A\in\mathcal{A}$, 由 $X,A\in\mathcal{A}$ 及差运算封闭, 得 $$A^{c}=X\setminus{}A\in\mathcal{A}.$$ 故 (a)(b)(c) 均成立. ($\Leftarrow$) 设 (a)(b)(c) 成立. $X\in\mathcal{A}$ 即**定义 4.1.1 (集合代数)** (1); 有限并封闭即 (3). 只需验证差运算封闭 (2): 对任意 $A,B\in\mathcal{A}$, 由 (b) 得 $B^{c}\in\mathcal{A}$, 由 (c) 得 $A^{c}\cup{}B\in\mathcal{A}$, 再由 (b) 得 $$A\setminus{}B=A\cap{}B^{c}=\left(A^{c}\cup{}B\right)^{c}\in\mathcal{A},$$ 其中第二式用到**定理 1.2.9 (De Morgan 定律)**. 故 $\mathcal{A}$ 是代数. 两方向结合, 命题得证. $\blacksquare$
 
 ## 6
 
@@ -96,7 +96,7 @@ $\blacksquare$
 
 ## 7
 
-证明**定理 4.5.4 (博雷尔集的乘积)**: 对欧氏空间中的博雷尔 $\sigma$-代数,
+证明**定理 4.5.4 (Borel 集的乘积)**: 对 Euclid 空间中的 Borel $\sigma$-代数,
 
 $$
 \mathcal{B}\left(\mathbb{R}^{m}\right)\otimes\mathcal{B}\left(\mathbb{R}^{n}\right)=\mathcal{B}\left(\mathbb{R}^{m+n}\right).
@@ -104,7 +104,7 @@ $$
 
 ### 解答 7
 
-记 $\pi_{1}:\mathbb{R}^{m+n}\to\mathbb{R}^{m}$, $\pi_{2}:\mathbb{R}^{m+n}\to\mathbb{R}^{n}$ 为两个坐标投影. 先建立一个辅助事实: 投影 $\pi_{i}$ 连续, 故把博雷尔集拉回成博雷尔集.
+记 $\pi_{1}:\mathbb{R}^{m+n}\to\mathbb{R}^{m}$, $\pi_{2}:\mathbb{R}^{m+n}\to\mathbb{R}^{n}$ 为两个坐标投影. 先建立一个辅助事实: 投影 $\pi_{i}$ 连续, 故把 Borel 集拉回成 Borel 集.
 
 辅助事实: 对连续映射 $f:\mathbb{R}^{m+n}\to\mathbb{R}^{m}$ (这里 $f=\pi_{1}$), 若 $A\in\mathcal{B}\left(\mathbb{R}^{m}\right)$, 则 $f^{-1}\left(A\right)\in\mathcal{B}\left(\mathbb{R}^{m+n}\right)$.
 

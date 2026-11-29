@@ -140,7 +140,7 @@ $\blacksquare$
 
 ## 2
 
-证明**定理 6.3.3 (卡拉西奥多里定理)** 第 (3) 条的唯一性, 并证明习题 17, 24.
+证明**定理 6.3.3 (Carathéodory 定理)** 第 (3) 条的唯一性, 并证明习题 17, 24.
 
 (1) 设 $\mathcal{E}\subset\mathcal{P}\left(X\right)$ 是代数, $\mu_{0}$ 是 $\mathcal{E}$ 上 $\sigma$-有限的准测度, $\mu^{*}$ 是由 $\mu_{0}$ 生成的外测度, $\mathcal{M}$ 是 $\mu^{*}$-可测集全体. 证明 $\mu^{*}|_{\mathcal{M}}$ 是 $\mu_{0}$ 到 $\mathcal{M}$ 的唯一延拓.
 
@@ -158,7 +158,7 @@ $$
 
 ### 解答 2
 
-由**命题 6.4.2 ($\mathcal{E}$ 上的准测度)**, **定义 5.4.4 (完备测度)**, **命题 5.2.5 (上连续性)**, (1) 唯一性. 由**定义 6.2.1 (准测度)**, $\mu_{0}$ 是代数 $\mathcal{E}$ 上的准测度. 先证 $\mu^{*}|_{\mathcal{M}}$ 确是 $\mu_{0}$ 的延拓: 由**定理 6.2.2 (由准测度生成外测度)**, $\mu^{*}|_{\mathcal{E}}=\mu_{0}$; 由**引理 6.3.2 (代数含于可测集)**, $\mathcal{E}\subset\mathcal{M}$; 由**定理 6.3.3 (卡拉西奥多里定理)** (1)(2), $\mathcal{M}$ 是 $\sigma$-代数且 $\mu^{*}|_{\mathcal{M}}$ 是完备测度. 故 $\mu^{*}|_{\mathcal{M}}$ 是 $\mu_{0}$ 到 $\mathcal{M}$ 的测度延拓.
+由**命题 6.4.2 ($\mathcal{E}$ 上的准测度)**, **定义 5.4.4 (完备测度)**, **命题 5.2.5 (上连续性)**, (1) 唯一性. 由**定义 6.2.1 (准测度)**, $\mu_{0}$ 是代数 $\mathcal{E}$ 上的准测度. 先证 $\mu^{*}|_{\mathcal{M}}$ 确是 $\mu_{0}$ 的延拓: 由**定理 6.2.2 (由准测度生成外测度)**, $\mu^{*}|_{\mathcal{E}}=\mu_{0}$; 由**引理 6.3.2 (代数含于可测集)**, $\mathcal{E}\subset\mathcal{M}$; 由**定理 6.3.3 (Carathéodory 定理)** (1)(2), $\mathcal{M}$ 是 $\sigma$-代数且 $\mu^{*}|_{\mathcal{M}}$ 是完备测度. 故 $\mu^{*}|_{\mathcal{M}}$ 是 $\mu_{0}$ 到 $\mathcal{M}$ 的测度延拓.
 
 再证唯一性. 设 $\nu$ 是 $\mathcal{M}$ 上任一满足 $\nu|_{\mathcal{E}}=\mu_{0}$ 的测度, 我们证明 $\nu=\mu^{*}|_{\mathcal{M}}$. 先设 $\mu_{0}\left(X\right)<\infty$.
 
@@ -172,7 +172,7 @@ $$
 
 步骤 2: $\nu=\mu^{*}$ 在 $\sigma\left(\mathcal{E}\right)$ 上. 令 $\mathcal{H}=\left\{A\in\sigma\left(\mathcal{E}\right):\nu\left(A\right)=\mu^{*}\left(A\right)\right\}$. 对 $E\in\mathcal{E}$, 由**定理 6.2.2 (由准测度生成外测度)** 与 $\nu|_{\mathcal{E}}=\mu_{0}$ 得 $\mu^{*}\left(E\right)=\mu_{0}\left(E\right)=\nu\left(E\right)$, 故 $\mathcal{E}\subset\mathcal{H}$. 验证 $\mathcal{H}$ 是单调类 (**定义 4.4.1 (单调类)**): 若 $\left\{A_{n}\right\}\subset\mathcal{H}$ 且 $A_{n}\uparrow{}A$, 由 $\nu,\mu^{*}|_{\mathcal{M}}$ 的下连续性 (**命题 5.2.4 (下连续性)**; $\sigma\left(\mathcal{E}\right)\subset\mathcal{M}$) 得 $\nu\left(A\right)=\lim_{n}\nu\left(A_{n}\right)=\lim_{n}\mu^{*}\left(A_{n}\right)=\mu^{*}\left(A\right)$, 故 $A\in\mathcal{H}$; 递减情形同理 (此处 $\mu^{*}\left(A_{1}\right)\le\mu^{*}\left(X\right)=\mu_{0}\left(X\right)<\infty$, 上连续性可用). 故 $\mathcal{H}$ 是包含代数 $\mathcal{E}$ 的单调类, 由**定理 4.4.2 (单调类定理)**, $\sigma\left(\mathcal{E}\right)\subset\mathcal{H}$, 即 $\nu=\mu^{*}$ 在 $\sigma\left(\mathcal{E}\right)$ 上.
 
-步骤 3: $\nu=\mu^{*}$ 在 $\mathcal{M}$ 上. 对任意 $A\in\mathcal{M}$, 由步骤 1 得 $\nu\left(A\right)\le\mu^{*}\left(A\right)$. 又因 $X\in\mathcal{E}$ (**定义 4.1.1 (集合代数)**), $\nu\left(X\right)=\mu_{0}\left(X\right)=\mu^{*}\left(X\right)$. 由步骤 1 作用于 $A^{c}\in\mathcal{M}$ (因 $\mathcal{M}$ 是 $\sigma$-代数, **定理 6.3.3 (卡拉西奥多里定理)** (1)), 以及 $A\in\mathcal{M}$ 给出 $\mu^{*}\left(X\right)=\mu^{*}\left(A\right)+\mu^{*}\left(A^{c}\right)$ (**定义 6.3.1 (卡拉西奥多里条件)** 于 $T=X$),
+步骤 3: $\nu=\mu^{*}$ 在 $\mathcal{M}$ 上. 对任意 $A\in\mathcal{M}$, 由步骤 1 得 $\nu\left(A\right)\le\mu^{*}\left(A\right)$. 又因 $X\in\mathcal{E}$ (**定义 4.1.1 (集合代数)**), $\nu\left(X\right)=\mu_{0}\left(X\right)=\mu^{*}\left(X\right)$. 由步骤 1 作用于 $A^{c}\in\mathcal{M}$ (因 $\mathcal{M}$ 是 $\sigma$-代数, **定理 6.3.3 (Carathéodory 定理)** (1)), 以及 $A\in\mathcal{M}$ 给出 $\mu^{*}\left(X\right)=\mu^{*}\left(A\right)+\mu^{*}\left(A^{c}\right)$ (**定义 6.3.1 (Carathéodory 条件)** 于 $T=X$),
 
 $$
 \nu\left(A\right)=\nu\left(X\right)-\nu\left(A^{c}\right)=\mu^{*}\left(X\right)-\nu\left(A^{c}\right)\ge\mu^{*}\left(X\right)-\mu^{*}\left(A^{c}\right)=\mu^{*}\left(A\right).
@@ -196,7 +196,7 @@ $$
 \mu^{*}\left(E\cap\bigcup_{j=1}^{\infty}A_{j}\right)\le\sum_{j=1}^{\infty}\mu^{*}\left(E\cap{}A_{j}\right).
 $$
 
-另一方面, 由每个 $A_{j}$ 可测 (**定义 6.3.1 (卡拉西奥多里条件)**), 对任意 $T\subset{}X$ 与任意 $N$, 归纳地使用卡拉西奥多里条件于 $T$ 得
+另一方面, 由每个 $A_{j}$ 可测 (**定义 6.3.1 (Carathéodory 条件)**), 对任意 $T\subset{}X$ 与任意 $N$, 归纳地使用 Carathéodory 条件于 $T$ 得
 
 $$
 \mu^{*}\left(T\right)=\sum_{j=1}^{N}\mu^{*}\left(T\cap{}A_{j}\right)+\mu^{*}\left(T\cap\left(\bigcup_{j=1}^{N}A_{j}\right)^{c}\right).
@@ -218,7 +218,7 @@ $$
 
 $\blacksquare$
 
-(3) 习题 24. (a) 由 $A\cap{}E=B\cap{}E$ 得 $\left(A\setminus{}B\right)\cap{}E=\emptyset$, 且 $A\setminus{}B\in\mathcal{M}$. 因 $A\setminus{}B$ 可测, 用**定义 6.3.1 (卡拉西奥多里条件)** 于 $T=X$:
+(3) 习题 24. (a) 由 $A\cap{}E=B\cap{}E$ 得 $\left(A\setminus{}B\right)\cap{}E=\emptyset$, 且 $A\setminus{}B\in\mathcal{M}$. 因 $A\setminus{}B$ 可测, 用**定义 6.3.1 (Carathéodory 条件)** 于 $T=X$:
 
 $$
 \mu^{*}\left(X\right)=\mu^{*}\left(X\cap\left(A\setminus{}B\right)\right)+\mu^{*}\left(X\cap\left(A\setminus{}B\right)^{c}\right)=\mu\left(A\setminus{}B\right)+\mu^{*}\left(X\setminus\left(A\setminus{}B\right)\right).
