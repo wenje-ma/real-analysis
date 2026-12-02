@@ -2,15 +2,15 @@
 
 ## 3
 
-设 $-\infty\le{}a<{}b<\infty$, 所有左开右闭区间 $\left(a,b\right]$ 以及 $\left(a,\infty\right)$, $\emptyset$ 称为 h 区间. 证明 h 区间的有限不交并形成的集族 $\mathcal{E}$ 是一个代数 (**定义 6.4.1 (h 区间)**).
+设 $-\infty\le{}a<{}b<\infty$, 所有左开右闭区间 $(a,b]$ 以及 $(a,\infty)$, $\emptyset$ 称为 h 区间. 证明 h 区间的有限不交并形成的集族 $\mathcal{E}$ 是一个代数 (**定义 6.4.1 (h 区间)**).
 
 ## 1
 
-由 $F\left(x\right)=x$ 构造的 Lebesgue 测度 $m$ (**定义 6.4.6 (Lebesgue 测度)**) 满足:
+由 $F(x)=x$ 构造的 Lebesgue 测度 $m$ (**定义 6.4.6 (Lebesgue 测度)**) 满足:
 
-(1) $m$ 是平移不变的: $m\left(E+x\right)=m\left(E\right)$ 对所有可测集 $E$ 和 $x\in\mathbb{R}$ 成立;
+(1) $m$ 是平移不变的: $m(E+x)=m(E)$ 对所有可测集 $E$ 和 $x\in\mathbb{R}$ 成立;
 
-(2) $m$ 是尺度不变的: $m\left(rE\right)=\left|r\right|m\left(E\right)$ 对所有可测集 $E$ 和 $r\in\mathbb{R}$ 成立.
+(2) $m$ 是尺度不变的: $m(rE)=|r|m(E)$ 对所有可测集 $E$ 和 $r\in\mathbb{R}$ 成立.
 
 ## 2
 
@@ -30,6 +30,6 @@
 
 证明习题 30, 33.
 
-30. 设 $E\in\mathcal{L}$ 且 $m\left(E\right)>0$. 证明对任意 $\alpha<1$, 存在开区间 $I$ 使 $m\left(E\cap{}I\right)>\alpha{}m\left(I\right)$.
+30. 设 $E\in\mathcal{L}$ 且 $m(E)>0$. 证明对任意 $\alpha<1$, 存在开区间 $I$ 使 $m(E\cap{}I)>\alpha{}m(I)$.
 
-33. 证明存在 Borel 集 $A\subset\left[0,1\right]$ 使对 $\left[0,1\right]$ 的每个子区间 $I$, 都有 $0<{}m\left(A\cap{}I\right)<{}m\left(I\right)$. (提示: $\left[0,1\right]$ 的每个子区间都含正测度的 Cantor 型集.)
+33. 证明存在 Borel 集 $A\subset[0,1]$ 使对 $[0,1]$ 的每个子区间 $I$, 都有 $0<{}m(A\cap{}I)<{}m(I)$. (提示: $[0,1]$ 的每个子区间都含正测度的 Cantor 型集.)
