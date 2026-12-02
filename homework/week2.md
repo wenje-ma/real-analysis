@@ -30,10 +30,10 @@ $$
 
 ## 2
 
-证明**定理 5.4.6 (测度完备化定理)**: 任意测度空间 $(X,\mathcal{F},\mu)$ 都可以完备化. 即存在完备测度空间 $(X,\mathcal{M},\overline\mu)$ 使得:
+证明**定理 5.4.6 (测度完备化定理)**: 任意测度空间 $(X,\mathcal{F},\mu)$ 都可以完备化. 即存在完备测度空间 $(X,\mathcal{M},\bar\mu)$ 使得:
 
 (1) $\mathcal{F}\subset\mathcal{M}$;
 
-(2) $\overline\mu|_{\mathcal{F}}=\mu$;
+(2) $\bar\mu|_{\mathcal{F}}=\mu$;
 
 (3) $\mathcal{M}$ 是包含 $\mathcal{F}$ 的最小完备 $\sigma$-代数.
