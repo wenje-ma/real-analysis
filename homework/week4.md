@@ -10,7 +10,7 @@
 
 (1) $m$ 是平移不变的: $m(E+x)=m(E)$ 对所有可测集 $E$ 和 $x\in\mathbb{R}$ 成立;
 
-(2) $m$ 是尺度不变的: $m(rE)=|r|m(E)$ 对所有可测集 $E$ 和 $r\in\mathbb{R}$ 成立.
+(2) $m$ 是尺度不变的: $m(rE)=\left|r\right|m(E)$ 对所有可测集 $E$ 和 $r\in\mathbb{R}$ 成立.
 
 ## 2
 

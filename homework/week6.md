@@ -6,7 +6,7 @@
 
 (a) 集合 $\{x:f(x)\ne0\}$ 是 $\sigma$-有限的;
 
-(b) 对 $f,g\in{}L^{1}$, $\int_{E}f\,\mathrm{d}\mu=\int_{E}g\,\mathrm{d}\mu$ 对任意可测集 $E$ 成立, 当且仅当 $\int|f-g|\mathrm{d}\mu=0$, 当且仅当 $f=g$ 关于 $\mu$ 几乎处处.
+(b) 对 $f,g\in{}L^{1}$, $\int_{E}f\,\mathrm{d}\mu=\int_{E}g\,\mathrm{d}\mu$ 对任意可测集 $E$ 成立, 当且仅当 $\int\left|f-g\right|\mathrm{d}\mu=0$, 当且仅当 $f=g$ 关于 $\mu$ 几乎处处.
 
 ## 4
 

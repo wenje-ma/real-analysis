@@ -4,7 +4,7 @@
 
 设 $\mu(X)<\infty$, $f:X\times[0,1]\to\mathbb{C}$ 满足: 对每个 $y\in[0,1]$, $f(\cdot,y)$ 可测; 对每个 $x\in{}X$, $f(x,\cdot)$ 连续.
 
-(a) 若 $0<\varepsilon,\delta<1$, 则 $E_{\varepsilon,\delta}=\{x:|f(x,y)-f(x,0)|\le\varepsilon\text{~对所有~}y<\delta\}$ 是可测集;
+(a) 若 $0<\varepsilon,\delta<1$, 则 $E_{\varepsilon,\delta}=\{x:\left|f(x,y)-f(x,0)\right|\le\varepsilon\text{~对所有~}y<\delta\}$ 是可测集;
 
 (b) 对任意 $\varepsilon>0$ 存在集合 $E\subset{}X$ 使得 $\mu(E)<\varepsilon$ 且 $f(\cdot,y)\to{}f(\cdot,0)$ 在 $E^{c}$ 上一致收敛 ($y\to0$).
 
