@@ -2,7 +2,7 @@
 
 ## 3
 
-设 $-\infty\le{}a<{}b<\infty$, 所有左开右闭区间 $(a,b]$ 以及 $(a,\infty)$, $\emptyset$ 称为 h 区间. 证明 h 区间的有限不交并形成的集族 $\mathcal{E}$ 是一个代数 (**定义 6.4.1 (h 区间)**).
+设 $-\infty\le{}a<{}b<\infty$, 所有左开右闭区间 $\left(a,b\right]$ 以及 $(a,\infty)$, $\emptyset$ 称为 h 区间. 证明 h 区间的有限不交并形成的集族 $\mathcal{E}$ 是一个代数 (**定义 6.4.1 (h 区间)**).
 
 ## 1
 
@@ -10,7 +10,7 @@
 
 (1) $m$ 是平移不变的: $m(E+x)=m(E)$ 对所有可测集 $E$ 和 $x\in\mathbb{R}$ 成立;
 
-(2) $m$ 是尺度不变的: $m(rE)=\left|r\right|m(E)$ 对所有可测集 $E$ 和 $r\in\mathbb{R}$ 成立.
+(2) $m$ 是尺度不变的: $m(rE)=\lvert{}r\rvert{}m(E)$ 对所有可测集 $E$ 和 $r\in\mathbb{R}$ 成立.
 
 ## 2
 

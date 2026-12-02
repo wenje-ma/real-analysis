@@ -28,10 +28,10 @@ $$
 
 在 $\mathbb{R}$ 上, 证明**例 4.3.3 (实数上的 Borel 代数)**: 以下集合族生成相同的 Borel $\sigma$-代数 $\mathcal{B}(\mathbb{R})$:
 
-所有开集 $\tau$, 所有闭集 $\mathcal{F}$, 所有开区间 $\{(a,b)\}$, 所有闭区间 $\{[a,b]\}$, 所有左开右闭区间 $\{(a,b]\}$.
+所有开集 $\tau$, 所有闭集 $\mathcal{F}$, 所有开区间 $\{(a,b)\}$, 所有闭区间 $\{[a,b]\}$, 所有左开右闭区间 $\{\left(a,b\right]\}$.
 
 即证明
 
 $$
-\mathcal{B}(\mathbb{R})=\sigma(\tau)=\sigma(\mathcal{F})=\sigma(\{(a,b)\})=\sigma(\{[a,b]\})=\sigma(\{(a,b]\}).
+\mathcal{B}(\mathbb{R})=\sigma(\tau)=\sigma(\mathcal{F})=\sigma(\{(a,b)\})=\sigma(\{[a,b]\})=\sigma(\{\left(a,b\right]\}).
 $$

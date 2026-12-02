@@ -6,7 +6,7 @@
 
 (a) $\nu^{+}(E)=\sup\{\nu(F):F\in\mathcal{M},F\subset{}E\}$, 且 $\nu^{-}(E)=-\inf\{\nu(F):F\in\mathcal{M},F\subset{}E\}$;
 
-(b) $\left|\nu\right|(E)=\sup\{\sum_{i}\left|\nu(E_{i})\right|:n\in\mathbb{N},E_{1},\dots,E_{n}\text{~两两不交},\bigcup_{i=1}^{n}E_{i}=E\}$.
+(b) $\lvert\nu\rvert(E)=\sup\{\sum_{i}\lvert\nu(E_{i})\rvert:n\in\mathbb{N},E_{1},\dots,E_{n}\text{~两两不交},\bigcup_{i=1}^{n}E_{i}=E\}$.
 
 ## 5
 
@@ -14,7 +14,7 @@
 
 ## 6
 
-设 $\mu$ 是正测度. 一族函数 $\{f_{\alpha}\}_{\alpha\in{}A}\subset{}L^{1}(\mu)$ 称为一致可积的, 若对任意 $\varepsilon>0$ 存在 $\delta>0$ 使得 $\left|\int_{E}f_{\alpha}\,\mathrm{d}\mu\right|<\varepsilon$ 对所有 $\alpha\in{}A$ 成立, 只要 $\mu(E)<\delta$.
+设 $\mu$ 是正测度. 一族函数 $\{f_{\alpha}\}_{\alpha\in{}A}\subset{}L^{1}(\mu)$ 称为一致可积的, 若对任意 $\varepsilon>0$ 存在 $\delta>0$ 使得 $\lvert\int_{E}f_{\alpha}\,\mathrm{d}\mu\rvert<\varepsilon$ 对所有 $\alpha\in{}A$ 成立, 只要 $\mu(E)<\delta$.
 
 (a) $L^{1}(\mu)$ 的任意有限子集是一致可积的;
 

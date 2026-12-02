@@ -6,11 +6,11 @@
 
 ## 4
 
-设 $f\in{}L^{1}(\mathbb{R}^{n})$ 且 $f\ne0$. 证明存在 $C,R>0$ 使得 $Hf(x)\ge{}C\left|x\right|^{-n}$ 对 $\left|x\right|>R$ 成立. 从而当 $\lambda$ 充分小时, $m(\{x:Hf(x)>\lambda\})\ge{}C'\lambda^{-1}$, 故极大定理中的估计本质上是尖锐的.
+设 $f\in{}L^{1}(\mathbb{R}^{n})$ 且 $f\ne0$. 证明存在 $C,R>0$ 使得 $Hf(x)\ge{}C\lvert{}x\rvert^{-n}$ 对 $\lvert{}x\rvert>R$ 成立. 从而当 $\lambda$ 充分小时, $m(\{x:Hf(x)>\lambda\})\ge{}C'\lambda^{-1}$, 故极大定理中的估计本质上是尖锐的.
 
 ## 5
 
-Hardy-Littlewood 极大函数的一个有用变体是 $H^{*}f(x)=\sup\{\frac{1}{m(B)}\int_{B}\left|f(y)\right|\mathrm{d}y:B\text{~是球},x\in{}B\}$. 证明 $Hf\le{}H^{*}f\le2^{n}Hf$.
+Hardy-Littlewood 极大函数的一个有用变体是 $H^{*}f(x)=\sup\{\frac{1}{m(B)}\int_{B}\lvert{}f(y)\rvert\mathrm{d}y:B\text{~是球},x\in{}B\}$. 证明 $Hf\le{}H^{*}f\le2^{n}Hf$.
 
 ## 6
 

@@ -2,7 +2,7 @@
 
 ## 3
 
-若 $f$ 在 $[0,\infty)$ 上连续, 对 $\alpha>0$ 和 $x\ge0$, 令
+若 $f$ 在 $\left[0,\infty\right)$ 上连续, 对 $\alpha>0$ 和 $x\ge0$, 令
 
 $$
 I_{\alpha}f(x)=\frac{1}{\Gamma(\alpha)}\int_{0}^{x}(x-t)^{\alpha-1}f(t)\mathrm{d}t,
@@ -20,17 +20,17 @@ $S^{n-1}$ 上的测度 $\sigma$ 在旋转下不变.
 
 ## 5
 
-对哪些实值 $a$ 和 $b$, $\left|x\right|^{a}\left|\log\left|x\right|\right|^{b}$ 在集合 $\{x\in\mathbb{R}^{n}:\left|x\right|<1/2\}$ 上可积? 在集合 $\{x\in\mathbb{R}^{n}:\left|x\right|>2\}$ 上可积?
+对哪些实值 $a$ 和 $b$, $\lvert{}x\rvert^{a}\lvert\log\lvert{}x\rvert\rvert^{b}$ 在集合 $\{x\in\mathbb{R}^{n}:\lvert{}x\rvert<1/2\}$ 上可积? 在集合 $\{x\in\mathbb{R}^{n}:\lvert{}x\rvert>2\}$ 上可积?
 
 ## 2
 
 设 $\nu$ 是 $(X,\mathcal{M})$ 上的符号测度.
 
-(a) $L^{1}(\nu)=L^{1}(\left|\nu\right|)$;
+(a) $L^{1}(\nu)=L^{1}(\lvert\nu\rvert)$;
 
-(b) 若 $f\in{}L^{1}(\nu)$, 则 $\left|\int{}f\,\mathrm{d}\nu\right|\le\int\left|f\right|\mathrm{d}\left|\nu\right|$;
+(b) 若 $f\in{}L^{1}(\nu)$, 则 $\lvert\int{}f\,\mathrm{d}\nu\rvert\le\int\lvert{}f\rvert\mathrm{d}\lvert\nu\rvert$;
 
-(c) 若 $E\in\mathcal{M}$, 则 $\left|\nu\right|(E)=\sup\{\left|\int_{E}f\,\mathrm{d}\nu\right|:\left|f\right|\le1\}$.
+(c) 若 $E\in\mathcal{M}$, 则 $\lvert\nu\rvert(E)=\sup\{\lvert\int_{E}f\,\mathrm{d}\nu\rvert:\lvert{}f\rvert\le1\}$.
 
 ## 3
 
