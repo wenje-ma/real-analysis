@@ -6,19 +6,19 @@
 
 (a) 集合 $\{x:f(x)\ne0\}$ 是 $\sigma$-有限的;
 
-(b) 对 $f,g\in{}L^{1}$, $\int_{E}f\,\rm{d}\mu=\int_{E}g\,\rm{d}\mu$ 对任意可测集 $E$ 成立, 当且仅当 $\int\lv{}f-g\rv\rm{d}\mu=0$, 当且仅当 $f=g$ 关于 $\mu$ 几乎处处.
+(b) 对 $f,g\in{}L^{1}$, $\int_{E}f\,\mathrm{d}\mu=\int_{E}g\,\mathrm{d}\mu$ 对任意可测集 $E$ 成立, 当且仅当 $\int\lvert{}f-g\rvert\mathrm{d}\mu=0$, 当且仅当 $f=g$ 关于 $\mu$ 几乎处处.
 
 ## 4
 
 证明:
 
-14. 若 $f\in{}L^{+}$, 令 $\lambda(E)=\int_{E}f\,\rm{d}\mu$ (对 $E\in\cal{M}$). 则 $\lambda$ 是 $\cal{M}$ 上的测度, 且对任意 $g\in{}L^{+}$, $\int{}g\,\rm{d}\lambda=\int{}fg\,\rm{d}\mu$.
+14. 若 $f\in{}L^{+}$, 令 $\lambda(E)=\int_{E}f\,\mathrm{d}\mu$ (对 $E\in\mathcal{M}$). 则 $\lambda$ 是 $\mathcal{M}$ 上的测度, 且对任意 $g\in{}L^{+}$, $\int{}g\,\mathrm{d}\lambda=\int{}fg\,\mathrm{d}\mu$.
 
-16. 若 $f\in{}L^{+}$ 且 $\int{}f<\infty$, 对每个 $\ep>0$ 存在 $E\in\cal{M}$ 使得 $\mu(E)<\infty$ 且 $\int_{E}f>(\int{}f)-\ep$.
+16. 若 $f\in{}L^{+}$ 且 $\int{}f<\infty$, 对每个 $\varepsilon>0$ 存在 $E\in\mathcal{M}$ 使得 $\mu(E)<\infty$ 且 $\int_{E}f>(\int{}f)-\varepsilon$.
 
 ## 2
 
-证明: $f_{n}$ 依测度收敛到 $f$ 当且仅当对任意子列 $\{f_{n_{k}}\}$ 存在子子列 $\{f_{n'_{k}}\}$ 使得 $f_{n'_{k}}\to{}f$ 几乎处处. 特别地, 若 $\phi:\bb{R}\to\bb{R}$ 是连续函数, 则 $\phi(f_{n})\xrightarrow{\mu}\phi(f)$.
+证明: $f_{n}$ 依测度收敛到 $f$ 当且仅当对任意子列 $\{f_{n_{k}}\}$ 存在子子列 $\{f_{n'_{k}}\}$ 使得 $f_{n'_{k}}\to{}f$ 几乎处处. 特别地, 若 $\phi:\mathbb{R}\to\mathbb{R}$ 是连续函数, 则 $\phi(f_{n})\xrightarrow{\mu}\phi(f)$.
 
 ## 2
 
