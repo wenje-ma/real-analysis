@@ -2,7 +2,7 @@
 
 ## 3
 
-设 $(X,\mathcal{M},\mu)$ 是 $\sigma$-有限测度空间, $\mathcal{N}$ 是 $\mathcal{M}$ 的子 $\sigma$-代数, $\nu=\mu|_{\mathcal{N}}$. 若 $f\in{}L^{1}(\mu)$, 则存在 $g\in{}L^{1}(\nu)$ (从而 $g$ 是 $\mathcal{N}$-可测的) 使得 $\int_{E}f\,\mathrm{d}\mu=\int_{E}g\,\mathrm{d}\nu$ 对一切 $E\in\mathcal{N}$ 成立; 若 $g'$ 是另一个这样的函数, 则 $g=g'$ $\nu$-几乎处处.
+设 $(X,\mathcal{M},\mu)$ 是 $\sigma$-有限测度空间, $\mathcal{N}$ 是 $\mathcal{M}$ 的子 $\sigma$-代数, $\nu=\mu|_{\mathcal{N}}$. 若 $f\in{}L^{1}(\mu)$, 则存在 $g\in{}L^{1}(\nu)$ (从而 $g$ 是 $\mathcal{N}$-可测的) 使得 $\int_{E}f\,d\mu=\int_{E}g\,d\nu$ 对一切 $E\in\mathcal{N}$ 成立; 若 $g'$ 是另一个这样的函数, 则 $g=g'$ $\nu$-几乎处处.
 
 ## 4
 
@@ -10,7 +10,7 @@
 
 ## 5
 
-Hardy-Littlewood 极大函数的一个有用变体是 $H^{*}f(x)=\sup\{\frac{1}{m(B)}\int_{B}\lvert{}f(y)\rvert\mathrm{d}y:B\text{~是球},x\in{}B\}$. 证明 $Hf\le{}H^{*}f\le2^{n}Hf$.
+Hardy-Littlewood 极大函数的一个有用变体是 $H^{*}f(x)=\sup\{\frac{1}{m(B)}\int_{B}\lvert{}f(y)\rvertdy:B\text{~是球},x\in{}B\}$. 证明 $Hf\le{}H^{*}f\le2^{n}Hf$.
 
 ## 6
 

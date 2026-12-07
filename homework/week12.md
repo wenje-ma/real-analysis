@@ -18,7 +18,7 @@
 
 (a) 令 $F(t)=t+if(t)$, 则 $L$ 是 $F$ 在 $[a,b]$ 上的全变差;
 
-(b) 若 $f$ 绝对连续, 则 $L=\int_{a}^{b}[1+(f'(t))^{2}]^{1/2}\mathrm{d}t$.
+(b) 若 $f$ 绝对连续, 则 $L=\int_{a}^{b}[1+(f'(t))^{2}]^{1/2}dt$.
 
 ## 4
 
@@ -34,4 +34,4 @@
 
 (c) 若 $F$ 凸且 $t_{0}\in(a,b)$, 则存在 $\beta\in\mathbb{R}$ 使 $F(t)-F(t_{0})\ge\beta(t-t_{0})$ 对所有 $t\in(a,b)$ 成立;
 
-(d) (Jensen 不等式) 若 $(X,\mathcal{M},\mu)$ 是测度空间且 $\mu(X)=1$, $g:X\to(a,b)\in{}L^{1}(\mu)$, $F$ 在 $(a,b)$ 上凸, 则 $F(\int{}g\,\mathrm{d}\mu)\le\int{}F\circ{}g\,\mathrm{d}\mu$.
+(d) (Jensen 不等式) 若 $(X,\mathcal{M},\mu)$ 是测度空间且 $\mu(X)=1$, $g:X\to(a,b)\in{}L^{1}(\mu)$, $F$ 在 $(a,b)$ 上凸, 则 $F(\int{}g\,d\mu)\le\int{}F\circ{}g\,d\mu$.

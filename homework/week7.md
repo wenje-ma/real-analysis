@@ -18,8 +18,8 @@
 
 ## 6
 
-设 $X=Y=[0,1]$, $\mathcal{M}=\mathcal{N}=\mathcal{B}_{[0,1]}$, $\mu$ 是 Lebesgue 测度, $\nu$ 是计数测度. 若 $D=\{(x,x):x\in[0,1]\}$ 是 $X\times{}Y$ 中的对角线, 则 $\iint\chi_{D}\,\mathrm{d}\mu\,\mathrm{d}\nu$, $\iint\chi_{D}\,\mathrm{d}\nu\,\mathrm{d}\mu$ 与 $\int\chi_{D}\,\mathrm{d}(\mu\times\nu)$ 不全相等.
+设 $X=Y=[0,1]$, $\mathcal{M}=\mathcal{N}=\mathcal{B}_{[0,1]}$, $\mu$ 是 Lebesgue 测度, $\nu$ 是计数测度. 若 $D=\{(x,x):x\in[0,1]\}$ 是 $X\times{}Y$ 中的对角线, 则 $\iint\chi_{D}\,d\mu\,d\nu$, $\iint\chi_{D}\,d\nu\,d\mu$ 与 $\int\chi_{D}\,d(\mu\times\nu)$ 不全相等.
 
 ## 2
 
-设 $(X,\mathcal{M},\mu)$ 是 $\sigma$-有限测度空间且 $f\in{}L^{+}(X)$. 令 $G_{f}=\{(x,y)\in{}X\times[0,\infty]:y\le{}f(x)\}$. 则 $G_{f}$ 是 $\mathcal{M}\otimes\mathcal{B}_{\mathbb{R}}$-可测的且 $\mu\times{}m(G_{f})=\int{}f\,\mathrm{d}\mu$; 若把定义中 $y\le{}f(x)$ 的不等式换成 $y<{}f(x)$, 结论同样成立.
+设 $(X,\mathcal{M},\mu)$ 是 $\sigma$-有限测度空间且 $f\in{}L^{+}(X)$. 令 $G_{f}=\{(x,y)\in{}X\times[0,\infty]:y\le{}f(x)\}$. 则 $G_{f}$ 是 $\mathcal{M}\otimes\mathcal{B}_{\mathbb{R}}$-可测的且 $\mu\times{}m(G_{f})=\int{}f\,d\mu$; 若把定义中 $y\le{}f(x)$ 的不等式换成 $y<{}f(x)$, 结论同样成立.

@@ -22,10 +22,10 @@ $$
 
 设 $f,g$ 是可积函数, $a,b\in\mathbb{R}$, 证明:
 
-1. 线性性: $\int_{X}(af+bg)\mathrm{d}\mu=a\int_{X}f\,\mathrm{d}\mu+b\int_{X}g\,\mathrm{d}\mu$;
+1. 线性性: $\int_{X}(af+bg)d\mu=a\int_{X}f\,d\mu+b\int_{X}g\,d\mu$;
 
-2. 单调性: 若 $f\le{}g$ 几乎处处, 则 $\int_{X}f\,\mathrm{d}\mu\le\int_{X}g\,\mathrm{d}\mu$;
+2. 单调性: 若 $f\le{}g$ 几乎处处, 则 $\int_{X}f\,d\mu\le\int_{X}g\,d\mu$;
 
-3. 三角不等式: $\lvert\int_{X}f\,\mathrm{d}\mu\rvert\le\int_{X}\lvert{}f\rvert\mathrm{d}\mu$;
+3. 三角不等式: $\lvert\int_{X}f\,d\mu\rvert\le\int_{X}\lvert{}f\rvertd\mu$;
 
-4. 若 $f=g$ 几乎处处, 则 $\int_{X}f\,\mathrm{d}\mu=\int_{X}g\,\mathrm{d}\mu$.
+4. 若 $f=g$ 几乎处处, 则 $\int_{X}f\,d\mu=\int_{X}g\,d\mu$.
