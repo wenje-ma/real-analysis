@@ -10,7 +10,7 @@
 
 ## 5
 
-Hardy-Littlewood 极大函数的一个有用变体是 $H^{*}f(x)=\sup\{\frac{1}{m(B)}\int_{B}\lvert{}f(y)\rvertdy:B\text{~是球},x\in{}B\}$. 证明 $Hf\le{}H^{*}f\le2^{n}Hf$.
+Hardy-Littlewood 极大函数的一个有用变体是 $H^{*}f(x)=\sup\{\frac{1}{m(B)}\int_{B}\lvert{}f(y)\rvert{}dy:B\text{~是球},x\in{}B\}$. 证明 $Hf\le{}H^{*}f\le2^{n}Hf$.
 
 ## 6
 

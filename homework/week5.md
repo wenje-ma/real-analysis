@@ -26,6 +26,6 @@ $$
 
 2. 单调性: 若 $f\le{}g$ 几乎处处, 则 $\int_{X}f\,d\mu\le\int_{X}g\,d\mu$;
 
-3. 三角不等式: $\lvert\int_{X}f\,d\mu\rvert\le\int_{X}\lvert{}f\rvertd\mu$;
+3. 三角不等式: $\lvert\int_{X}f\,d\mu\rvert\le\int_{X}\lvert{}f\rvert{}d\mu$;
 
 4. 若 $f=g$ 几乎处处, 则 $\int_{X}f\,d\mu=\int_{X}g\,d\mu$.

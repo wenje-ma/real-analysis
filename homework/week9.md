@@ -28,7 +28,7 @@ $S^{n-1}$ 上的测度 $\sigma$ 在旋转下不变.
 
 (a) $L^{1}(\nu)=L^{1}(\lvert\nu\rvert)$;
 
-(b) 若 $f\in{}L^{1}(\nu)$, 则 $\lvert\int{}f\,d\nu\rvert\le\int\lvert{}f\rvertd\lvert\nu\rvert$;
+(b) 若 $f\in{}L^{1}(\nu)$, 则 $\lvert\int{}f\,d\nu\rvert\le\int\lvert{}f\rvert{}d\lvert\nu\rvert$;
 
 (c) 若 $E\in\mathcal{M}$, 则 $\lvert\nu\rvert(E)=\sup\{\lvert\int_{E}f\,d\nu\rvert:\lvert{}f\rvert\le1\}$.
 

@@ -30,6 +30,6 @@
 
 设 $f(x)=x^{-1}\sin{}x$.
 
-(a) 证明 $\int_{0}^{\infty}\lvert{}f(x)\rvertdx=\infty$.
+(a) 证明 $\int_{0}^{\infty}\lvert{}f(x)\rvert{}dx=\infty$.
 
 (b) 证明 $\lim_{b\to\infty}\int_{0}^{b}f(x)dx=\frac{1}{2}\pi$, 通过积分 $e^{-xy}\sin{}x$ 关于 $x$ 和 $y$.
