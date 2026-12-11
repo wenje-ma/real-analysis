@@ -16,7 +16,7 @@
 
 证明**定理 6.3.3 (Carathéodory 定理)** 第 (3) 条的唯一性, 并证明习题 17, 24.
 
-(1) 设 $\mathcal{E}\subset\mathcal{P}(X)$ 是代数, $\mu_{0}$ 是 $\mathcal{E}$ 上 $\sigma$-有限的准测度, $\mu^{*}$ 是由 $\mu_{0}$ 生成的外测度, $\mathcal{M}$ 是 $\mu^{*}$-可测集全体. 证明 $\mu^{*}|_{\mathcal{M}}$ 是 $\mu_{0}$ 到 $\mathcal{M}$ 的唯一延拓.
+(1) 设 $\mathcal{E}\subset\mathcal{P}(X)$ 是代数, $\mu_{0}$ 是 $\mathcal{E}$ 上 $\sigma$-有限的准测度, $\mu^{*}$ 是由 $\mu_{0}$ 生成的外测度, $\mathcal{M}$ 是 $\mu^{*}$-可测集全体. 证明 $\mu^{*}\vert_{\mathcal{M}}$ 是 $\mu_{0}$ 到 $\mathcal{M}$ 的唯一延拓.
 
 17. 设 $\mu^{*}$ 是 $X$ 上的外测度, $\{A_{j}\}_{j=1}^{\infty}$ 是一列两两不交的 $\mu^{*}$-可测集. 证明对任意 $E\subset{}X$, 有
 

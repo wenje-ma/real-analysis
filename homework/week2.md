@@ -34,6 +34,6 @@ $$
 
 (1) $\mathcal{F}\subset\mathcal{M}$;
 
-(2) $\bar\mu|_{\mathcal{F}}=\mu$;
+(2) $\bar\mu\vert_{\mathcal{F}}=\mu$;
 
 (3) $\mathcal{M}$ 是包含 $\mathcal{F}$ 的最小完备 $\sigma$-代数.

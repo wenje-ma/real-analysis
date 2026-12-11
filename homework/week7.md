@@ -4,13 +4,13 @@
 
 设 $\mu(X)<\infty$, $f:X\times[0,1]\to\mathbb{C}$ 满足: 对每个 $y\in[0,1]$, $f(\cdot,y)$ 可测; 对每个 $x\in{}X$, $f(x,\cdot)$ 连续.
 
-(a) 若 $0<\varepsilon,\delta<1$, 则 $E_{\varepsilon,\delta}=\{x:\lvert{}f(x,y)-f(x,0)\rvert\le\varepsilon\text{~对所有~}y<\delta\}$ 是可测集;
+(a) 若 $0<\epsilon,\delta<1$, 则 $E_{\epsilon,\delta}=\{x:|f(x,y)-f(x,0)|\le\epsilon\text{~对所有~}y<\delta\}$ 是可测集;
 
-(b) 对任意 $\varepsilon>0$ 存在集合 $E\subset{}X$ 使得 $\mu(E)<\varepsilon$ 且 $f(\cdot,y)\to{}f(\cdot,0)$ 在 $E^{c}$ 上一致收敛 ($y\to0$).
+(b) 对任意 $\epsilon>0$ 存在集合 $E\subset{}X$ 使得 $\mu(E)<\epsilon$ 且 $f(\cdot,y)\to{}f(\cdot,0)$ 在 $E^{c}$ 上一致收敛 ($y\to0$).
 
 ## 4
 
-(Luzin 定理) 若 $f:[a,b]\to\mathbb{C}$ 是 Lebesgue 可测的且 $\varepsilon>0$, 则存在紧集 $E\subset[a,b]$ 使得 $\mu(E^{c})<\varepsilon$ 且 $f|_{E}$ 连续.
+(Luzin 定理) 若 $f:[a,b]\to\mathbb{C}$ 是 Lebesgue 可测的且 $\epsilon>0$, 则存在紧集 $E\subset[a,b]$ 使得 $\mu(E^{c})<\epsilon$ 且 $f\vert_{E}$ 连续.
 
 ## 5
 

@@ -20,17 +20,17 @@ $S^{n-1}$ 上的测度 $\sigma$ 在旋转下不变.
 
 ## 5
 
-对哪些实值 $a$ 和 $b$, $\lvert{}x\rvert^{a}\lvert\log\lvert{}x\rvert\rvert^{b}$ 在集合 $\{x\in\mathbb{R}^{n}:\lvert{}x\rvert<1/2\}$ 上可积? 在集合 $\{x\in\mathbb{R}^{n}:\lvert{}x\rvert>2\}$ 上可积?
+对哪些实值 $a$ 和 $b$, $|x|^{a}|\log|x||^{b}$ 在集合 $\{x\in\mathbb{R}^{n}:|x|<1/2\}$ 上可积? 在集合 $\{x\in\mathbb{R}^{n}:|x|>2\}$ 上可积?
 
 ## 2
 
 设 $\nu$ 是 $(X,\mathcal{M})$ 上的符号测度.
 
-(a) $L^{1}(\nu)=L^{1}(\lvert\nu\rvert)$;
+(a) $L^{1}(\nu)=L^{1}(|\nu|)$;
 
-(b) 若 $f\in{}L^{1}(\nu)$, 则 $\lvert\int{}f\,d\nu\rvert\le\int\lvert{}f\rvert{}d\lvert\nu\rvert$;
+(b) 若 $f\in{}L^{1}(\nu)$, 则 $|\int{}f\,d\nu|\le\int|f|d|\nu|$;
 
-(c) 若 $E\in\mathcal{M}$, 则 $\lvert\nu\rvert(E)=\sup\{\lvert\int_{E}f\,d\nu\rvert:\lvert{}f\rvert\le1\}$.
+(c) 若 $E\in\mathcal{M}$, 则 $|\nu|(E)=\sup\{|\int_{E}f\,d\nu|:|f|\le1\}$.
 
 ## 3
 

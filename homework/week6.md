@@ -6,7 +6,7 @@
 
 (a) 集合 $\{x:f(x)\ne0\}$ 是 $\sigma$-有限的;
 
-(b) 对 $f,g\in{}L^{1}$, $\int_{E}f\,d\mu=\int_{E}g\,d\mu$ 对任意可测集 $E$ 成立, 当且仅当 $\int\lvert{}f-g\rvert{}d\mu=0$, 当且仅当 $f=g$ 关于 $\mu$ 几乎处处.
+(b) 对 $f,g\in{}L^{1}$, $\int_{E}f\,d\mu=\int_{E}g\,d\mu$ 对任意可测集 $E$ 成立, 当且仅当 $\int|f-g|d\mu=0$, 当且仅当 $f=g$ 关于 $\mu$ 几乎处处.
 
 ## 4
 
@@ -14,7 +14,7 @@
 
 14. 若 $f\in{}L^{+}$, 令 $\lambda(E)=\int_{E}f\,d\mu$ (对 $E\in\mathcal{M}$). 则 $\lambda$ 是 $\mathcal{M}$ 上的测度, 且对任意 $g\in{}L^{+}$, $\int{}g\,d\lambda=\int{}fg\,d\mu$.
 
-16. 若 $f\in{}L^{+}$ 且 $\int{}f<\infty$, 对每个 $\varepsilon>0$ 存在 $E\in\mathcal{M}$ 使得 $\mu(E)<\infty$ 且 $\int_{E}f>(\int{}f)-\varepsilon$.
+16. 若 $f\in{}L^{+}$ 且 $\int{}f<\infty$, 对每个 $\epsilon>0$ 存在 $E\in\mathcal{M}$ 使得 $\mu(E)<\infty$ 且 $\int_{E}f>(\int{}f)-\epsilon$.
 
 ## 2
 

@@ -2,15 +2,15 @@
 
 ## 3
 
-若 $f\in{}L^{1}(m)$ 且 $\varepsilon>0$, 则存在一个简单函数 $\varphi=\sum{}a_{j}\chi_{R_{j}}$, 其中每个 $R_{j}$ 是区间之积, 使得 $\int\lvert{}f-\varphi\rvert<\varepsilon$; 且存在一个在有界集外为零的连续函数 $g$, 使得 $\int\lvert{}f-g\rvert<\varepsilon$.
+若 $f\in{}L^{1}(m)$ 且 $\epsilon>0$, 则存在一个简单函数 $\phi=\sum{}a_{j}\chi_{R_{j}}$, 其中每个 $R_{j}$ 是区间之积, 使得 $\int|f-\phi|<\epsilon$; 且存在一个在有界集外为零的连续函数 $g$, 使得 $\int|f-g|<\epsilon$.
 
 ## 4
 
 (线性变量替换公式) 假设 $T\in{}GL(n,\mathbb{R})$.
 
-(a) 如果 $f$ 是 $\mathbb{R}^{n}$ 上的 Lebesgue 可测函数, 则 $f\circ{}T$ 也是. 如果 $f\ge0$ 或 $f\in{}L^{1}(m)$, 那么 $\int{}f(x)dx=\lvert\det{}T\rvert\int{}f\circ{}T(x)dx$.
+(a) 如果 $f$ 是 $\mathbb{R}^{n}$ 上的 Lebesgue 可测函数, 则 $f\circ{}T$ 也是. 如果 $f\ge0$ 或 $f\in{}L^{1}(m)$, 那么 $\int{}f(x)dx=|\det{}T|\int{}f\circ{}T(x)dx$.
 
-(b) 如果 $E\in\mathcal{L}^{n}$, 则 $T(E)\in\mathcal{L}^{n}$ 且 $m(T(E))=\lvert\det{}T\rvert{}m(E)$.
+(b) 如果 $E\in\mathcal{L}^{n}$, 则 $T(E)\in\mathcal{L}^{n}$ 且 $m(T(E))=|\det{}T|m(E)$.
 
 ## 5
 
@@ -30,6 +30,6 @@
 
 设 $f(x)=x^{-1}\sin{}x$.
 
-(a) 证明 $\int_{0}^{\infty}\lvert{}f(x)\rvert{}dx=\infty$.
+(a) 证明 $\int_{0}^{\infty}|f(x)|dx=\infty$.
 
 (b) 证明 $\lim_{b\to\infty}\int_{0}^{b}f(x)dx=\frac{1}{2}\pi$, 通过积分 $e^{-xy}\sin{}x$ 关于 $x$ 和 $y$.
